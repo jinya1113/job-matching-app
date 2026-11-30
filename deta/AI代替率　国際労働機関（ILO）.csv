@@ -1,0 +1,428 @@
+﻿職業分類コード（ISCO-08）,職業名（英語）,職業名（日本語）,AI曝露度2023,AI曝露度2025,標準偏差2025,AI曝露度分類2025
+1111,Legislators,立法議員,0.22,0.31,0.04,曝露なし
+1112,Senior Government Officials,政府高級職員,0.32,0.38,0.08,最小限の曝露
+1113,Traditional Chiefs and Heads of Villages,伝統的首長・村長,0.33,0.23,0.1,曝露なし
+1114,Senior Officials of Special-interest Organizations,利益団体上級役員,0.31,0.37,0.06,最小限の曝露
+1120,Managing Directors and Chief Executives,企業経営者・最高経営責任者,0.3,0.38,0.06,最小限の曝露
+1211,Finance Managers,財務管理者,0.3,0.37,0.04,最小限の曝露
+1212,Human Resource Managers,人事管理者,0.27,0.36,0.05,最小限の曝露
+1213,Policy and Planning Managers,政策・企画管理者,0.22,0.36,0.04,曝露なし
+1219,Business Services and Administration Managers Not Elsewhere Classified,その他の事業サービス・管理部門管理者,0.33,0.42,0.1,曝露レベル2
+1221,Sales and Marketing Managers,営業・マーケティング管理者,0.29,0.41,0.09,曝露レベル2
+1222,Advertising and Public Relations Managers,広告・広報管理者,0.33,0.39,0.05,最小限の曝露
+1223,Research and Development Managers,研究開発管理者,0.24,0.4,0.06,最小限の曝露
+1311,Agricultural and Forestry Production Managers,農林業生産管理者,0.29,0.27,0.13,最小限の曝露
+1312,Aquaculture and Fisheries Production Managers,養殖・漁業生産管理者,0.31,0.22,0.08,曝露なし
+1321,Manufacturing Managers,製造管理者,0.36,0.38,0.11,最小限の曝露
+1322,Mining Managers,鉱業管理者,0.36,0.35,0.11,最小限の曝露
+1323,Construction Managers,建設管理者,0.41,0.34,0.06,最小限の曝露
+1324,"Supply, Distribution and Related Managers",供給・物流管理者,0.39,0.38,0.05,最小限の曝露
+1330,Information and Communications Technology Service Managers,情報通信技術サービス管理者,0.31,0.44,0.07,曝露レベル2
+1341,Child Care Service Managers,保育サービス管理者,0.26,0.3,0.15,最小限の曝露
+1342,Health Service Managers,医療サービス管理者,0.32,0.36,0.05,最小限の曝露
+1343,Aged Care Service Managers,高齢者介護サービス管理者,0.25,0.34,0.09,最小限の曝露
+1344,Social Welfare Managers,社会福祉管理者,0.32,0.37,0.07,最小限の曝露
+1345,Education Managers,教育管理者,0.27,0.36,0.1,最小限の曝露
+1346,Financial and Insurance Services Branch managers,金融・保険支店管理者,0.41,0.47,0.12,曝露レベル2
+1349,Professional Services Managers Not Elsewhere Classified,その他の専門サービス管理者,0.32,0.38,0.07,最小限の曝露
+1411,Hotel Managers,ホテル管理者,0.4,0.37,0.13,曝露レベル1
+1412,Restaurant Managers,飲食店管理者,0.42,0.36,0.12,最小限の曝露
+1420,Retail and Wholesale Trade Managers,小売・卸売管理者,0.44,0.44,0.15,曝露レベル2
+1431,"Sports, Recreation and Cultural Centre Managers",スポーツ・娯楽・文化施設管理者,0.33,0.32,0.1,最小限の曝露
+2111,Physicists and Astronomers,物理学者・天文学者,0.35,0.38,0.14,曝露レベル1
+2112,Meteorologists,気象学者,0.44,0.54,0.13,曝露レベル3
+2113,Chemists,化学者,0.32,0.39,0.1,最小限の曝露
+2114,Geologists and geophysicists,地質学者・地球物理学者,0.32,0.36,0.1,最小限の曝露
+2120,"Mathematicians, Actuaries and Statisticians",数学者・アクチュアリー・統計学者,0.5,0.56,0.09,曝露レベル3
+2131,"Biologists, Botanists, Zoologists and Related Professionals",生物学者・植物学者・動物学者等,0.35,0.4,0.1,曝露レベル2
+2132,"Farming, Forestry and Fisheries Advisers",農林水産業指導専門職,0.3,0.29,0.1,曝露なし
+2133,Environmental Protection Professionals,環境保護専門職,0.36,0.38,0.04,最小限の曝露
+2141,Industrial and Production Engineers,産業・生産技術者,0.32,0.37,0.07,最小限の曝露
+2142,Civil Engineers,土木技術者,0.34,0.3,0.06,曝露なし
+2143,Environmental Engineers,環境技術者,0.32,0.38,0.07,最小限の曝露
+2144,Mechanical Engineers,機械技術者,0.31,0.32,0.07,曝露なし
+2145,Chemical Engineers,化学技術者,0.31,0.35,0.12,最小限の曝露
+2146,"Mining Engineers, Metallurgists and Related Professionals",鉱山・冶金技術者等,0.27,0.29,0.05,曝露なし
+2149,Engineering Professionals Not Elsewhere Classified,その他の工学専門職,0.22,0.3,0.08,曝露なし
+2151,Electrical Engineers,電気技術者,0.33,0.31,0.08,曝露なし
+2152,Electronics Engineers,電子技術者,0.29,0.42,0.13,曝露レベル2
+2153,Telecommunications Engineers,通信技術者,0.34,0.48,0.12,曝露レベル2
+2161,Building Architects,建築設計者,0.39,0.37,0.08,最小限の曝露
+2162,Landscape Architects,造園設計者,0.38,0.37,0.08,最小限の曝露
+2163,Product and Garment Designers,製品・衣服デザイナー,0.38,0.35,0.09,最小限の曝露
+2164,Town and Traffic Planners,都市・交通計画専門職,0.47,0.41,0.06,最小限の曝露
+2165,Cartographers and Surveyors,地図作成・測量専門職,0.38,0.44,0.12,曝露レベル2
+2166,Graphic and Multimedia Designers,グラフィック・マルチメディアデザイナー,0.42,0.49,0.09,曝露レベル2
+2211,Generalist Medical Practitioners,一般診療医,0.31,0.29,0.1,曝露なし
+2212,Specialist Medical Practitioners,専門医,0.29,0.27,0.12,曝露なし
+2221,Nursing Professionals,看護専門職,0.25,0.25,0.13,曝露なし
+2222,Midwifery Professionals,助産専門職,0.25,0.3,0.15,最小限の曝露
+2230,Traditional and Complementary Medicine Professionals,伝統・補完医療専門職,0.36,0.32,0.11,最小限の曝露
+2240,Paramedical Practitioners,準医師・臨床診療専門職,0.23,0.23,0.13,曝露なし
+2250,Veterinarians,獣医師,0.18,0.14,0.05,曝露なし
+2261,Dentists,歯科医師,0.21,0.15,0.06,曝露なし
+2262,Pharmacists,薬剤師,0.33,0.33,0.09,最小限の曝露
+2263,Environmental and Occupational Health and Hygiene Professionals,環境・労働衛生専門職,0.33,0.28,0.05,曝露なし
+2264,Physiotherapists,理学療法士,0.17,0.28,0.14,最小限の曝露
+2265,Dieticians and Nutritionists,栄養士・食事療法専門職,0.39,0.41,0.07,最小限の曝露
+2266,Audiologists and Speech Therapists,聴覚・言語療法専門職,0.2,0.24,0.04,曝露なし
+2267,Optometrists and Ophthalmic Opticians,検眼・眼鏡光学専門職,0.16,0.24,0.07,曝露なし
+2269,Health Professionals Not Elsewhere Classified,その他の保健医療専門職,0.16,0.2,0.08,曝露なし
+2310,University and Higher Education Teachers,大学・高等教育教員,0.32,0.37,0.12,最小限の曝露
+2320,Vocational Education Teachers,職業教育教員,0.39,0.35,0.12,最小限の曝露
+2330,Secondary Education Teachers,中等教育教員,0.33,0.3,0.07,曝露なし
+2341,Primary School Teachers,初等教育教員,0.32,0.26,0.09,曝露なし
+2342,Early Childhood Educators,幼児教育教員,0.17,0.21,0.05,曝露なし
+2351,Education Methods Specialists,教育方法専門職,0.35,0.39,0.11,曝露レベル1
+2352,Special Needs Teachers,特別支援教育教員,0.33,0.28,0.1,曝露なし
+2353,Other Language Teachers,その他の語学教員,0.54,0.34,0.11,最小限の曝露
+2354,Other Music Teachers,その他の音楽教員,0.36,0.35,0.09,最小限の曝露
+2355,Other Arts Teachers,その他の芸術教員,0.46,0.35,0.1,最小限の曝露
+2356,Information Technology Trainers,情報技術講師,0.52,0.47,0.1,曝露レベル2
+2359,Teaching Professionals Not Elsewhere Classified,その他の教育専門職,0.41,0.33,0.1,最小限の曝露
+2411,Accountants,会計専門職,0.52,0.51,0.08,曝露レベル3
+2412,Financial and Investment Advisers,金融・投資アドバイザー,0.45,0.57,0.11,曝露レベル3
+2413,Financial Analysts,金融アナリスト,0.59,0.62,0.06,曝露レベル4
+2421,Management and Organization Analysts,経営・組織分析専門職,0.43,0.46,0.1,曝露レベル2
+2422,Policy Administration Professionals,政策行政専門職,0.45,0.42,0.06,最小限の曝露
+2423,Personnel and Careers Professionals,人事・キャリア専門職,0.43,0.45,0.07,曝露レベル2
+2424,Training and Staff Development Professionals,研修・人材育成専門職,0.47,0.41,0.09,曝露レベル2
+2431,Advertising and Marketing Professionals,広告・マーケティング専門職,0.51,0.55,0.09,曝露レベル3
+2432,Public Relations Professionals,広報専門職,0.38,0.43,0.09,曝露レベル2
+2433,Technical and Medical Sales Professionals (excluding ICT),技術・医療営業専門職（ICT除く）,0.55,0.5,0.1,曝露レベル3
+2434,Information and Communications Technology Sales Professionals,情報通信技術営業専門職,0.55,0.51,0.09,曝露レベル3
+2511,Systems Analysts,システムアナリスト,0.37,0.49,0.05,曝露レベル2
+2512,Software Developers,ソフトウェア開発者,0.34,0.53,0.07,曝露レベル3
+2513,Web and Multimedia Developers,ウェブ・マルチメディア開発者,0.32,0.6,0.08,曝露レベル4
+2514,Applications Programmers,アプリケーションプログラマー,0.62,0.57,0.08,曝露レベル3
+2519,Software and Applications Developers and Analysts Not Elsewhere Classified,その他のソフトウェア・アプリ開発分析専門職,0.39,0.55,0.16,曝露レベル3
+2521,Database Designers and Administrators,データベース設計・管理者,0.38,0.57,0.08,曝露レベル3
+2522,Systems Aministrators,システム管理者,0.43,0.57,0.05,曝露レベル3
+2523,Computer Network Professionals,コンピュータネットワーク専門職,0.39,0.52,0.06,曝露レベル3
+2529,Database and Network Professionals Not Elsewhere Classified,その他のデータベース・ネットワーク専門職,0.44,0.49,0.06,曝露レベル2
+2611,Lawyers,弁護士,0.34,0.36,0.09,最小限の曝露
+2612,Judges,裁判官,0.27,0.31,0.08,曝露なし
+2619,Legal Professionals Not Elsewhere Classified,その他の法律専門職,0.31,0.37,0.09,最小限の曝露
+2621,Archivists and Curators,文書館専門職・学芸員,0.44,0.47,0.11,曝露レベル2
+2622,Librarians and Related Information Professionals,司書・情報専門職,0.65,0.55,0.04,曝露レベル3
+2631,Economists,経済学者,0.54,0.55,0.08,曝露レベル3
+2632,"Sociologists, Anthropologists and Related Professionals",社会学者・人類学者等,0.45,0.48,0.12,曝露レベル2
+2633,"Philosophers, Historians and Political Scientists",哲学者・歴史学者・政治学者,0.41,0.47,0.06,曝露レベル2
+2634,Psychologists,心理学者,0.41,0.39,0.14,曝露レベル1
+2635,Social Work and Counselling Professionals,ソーシャルワーク・相談専門職,0.29,0.28,0.1,曝露なし
+2636,Religious Professionals,宗教専門職,0.22,0.17,0.12,曝露なし
+2641,Authors and Related Writers,著述家・作家,0.68,0.55,0.09,曝露レベル3
+2642,Journalists,ジャーナリスト,0.55,0.54,0.1,曝露レベル3
+2643,"Translators, Interpreters and Other Linguists",翻訳者・通訳者・言語専門職,0.59,0.59,0.11,曝露レベル3
+2651,Visual Artists,視覚芸術家,0.24,0.21,0.04,曝露なし
+2652,"Musicians, Singers and Composers",音楽家・歌手・作曲家,0.38,0.28,0.09,曝露なし
+2653,Dancers and Choreographers,舞踊家・振付師,0.15,0.19,0.1,曝露なし
+2654,"Film, Stage and Related Directors and Producers",映画・舞台監督・制作者,0.26,0.37,0.07,最小限の曝露
+2655,Actors,俳優,0.31,0.31,0.15,最小限の曝露
+2656,"Announcers on Radio, Television and Other Media",放送・メディアアナウンサー,0.55,0.47,0.12,曝露レベル2
+2659,Creative and Performing Artists Not Elsewhere Classified,その他の創作・実演芸術家,0.2,0.13,0.06,曝露なし
+3111,Chemical and Physical Science Technicians,化学・物理科学技術員,0.23,0.26,0.09,曝露なし
+3112,Civil Engineering Technicians,土木技術員,0.31,0.28,0.07,曝露なし
+3113,Electrical Engineering Technicians,電気工学技術員,0.27,0.27,0.05,曝露なし
+3114,Electronics Engineering Technicians,電子工学技術員,0.31,0.38,0.11,最小限の曝露
+3115,Mechanical Engineering Technicians,機械工学技術員,0.34,0.26,0.08,曝露なし
+3116,Chemical Engineering Technicians,化学工学技術員,0.37,0.32,0.02,曝露なし
+3117,Mining and metallurgical technicians,鉱山・冶金技術員,0.29,0.28,0.06,曝露なし
+3118,Draughtspersons,製図技術員,0.44,0.35,0.11,最小限の曝露
+3119,Physical and Engineering Science Technicians Not Elsewhere Classified,その他の物理・工学技術員,0.42,0.26,0.05,曝露なし
+3121,Mining Supervisors,鉱業監督者,0.3,0.29,0.08,曝露なし
+3122,Manufacturing Supervisors,製造監督者,0.35,0.35,0.13,最小限の曝露
+3123,Construction Supervisors,建設監督者,0.2,0.28,0.06,曝露なし
+3131,Power Production Plant Operators,発電設備運転員,0.34,0.28,0.11,曝露なし
+3132,Incinerator and Water Treatment Plant Operators,焼却・水処理設備運転員,0.31,0.27,0.09,曝露なし
+3133,Chemical Processing Plant Controllers,化学処理設備制御員,0.37,0.29,0.1,曝露なし
+3134,Petroleum and Natural Gas Refining Plant Operators,石油・天然ガス精製設備運転員,0.3,0.29,0.11,曝露なし
+3135,Metal Production Process Controllers,金属生産工程制御員,0.41,0.31,0.13,最小限の曝露
+3141,Life Science Technicians (excluding Medical),生命科学技術員（医療除く）,0.37,0.38,0.18,曝露レベル1
+3142,Agricultural Technicians,農業技術員,0.27,0.26,0.09,曝露なし
+3143,Forestry Technicians,林業技術員,0.28,0.21,0.07,曝露なし
+3151,Ships' Engineers,船舶機関士,0.29,0.23,0.05,曝露なし
+3152,Ships' Deck Officers and Pilots,船舶航海士・水先人,0.35,0.29,0.11,曝露なし
+3153,Aircraft Pilots and Related Associate Professionals,航空機操縦士等,0.24,0.27,0.05,曝露なし
+3154,Air Traffic Controllers,航空管制官,0.3,0.31,0.09,最小限の曝露
+3155,Air Traffic Safety Electronics Technicians,航空交通安全電子技術員,0.3,0.34,0.1,最小限の曝露
+3211,Medical Imaging and Therapeutic Equipment Technicians,医療画像・治療機器技術員,0.2,0.22,0.03,曝露なし
+3212,Medical and Pathology Laboratory Technicians,臨床・病理検査技術員,0.3,0.31,0.16,最小限の曝露
+3213,Pharmaceutical Technicians and Assistants,薬剤技術員・助手,0.38,0.3,0.12,最小限の曝露
+3214,Medical and Dental Prosthetic Technicians,医療・歯科補綴技術員,0.16,0.18,0.05,曝露なし
+3221,Nursing Associate Professionals,看護准専門職,0.25,0.22,0.21,最小限の曝露
+3222,Midwifery Associate Professionals,助産准専門職,0.21,0.2,0.07,曝露なし
+3230,Traditional and Complementary Medicine Associate Professionals,伝統・補完医療准専門職,0.21,0.19,0.11,曝露なし
+3240,Veterinary Technicians and Assistants,獣医療技術員・助手,0.12,0.14,0.02,曝露なし
+3251,Dental Assistants and Therapists,歯科助手・歯科治療補助職,0.16,0.16,0.1,曝露なし
+3252,Medical Records and Health Information Technicians,診療記録・医療情報技術員,0.48,0.52,0.1,曝露レベル3
+3253,Community Health Workers,地域保健従事者,0.3,0.22,0.08,曝露なし
+3254,Dispensing Opticians,眼鏡調製技術員,0.26,0.24,0.07,曝露なし
+3255,Physiotherapy Technicians and Assistants,理学療法技術員・助手,0.17,0.17,0.07,曝露なし
+3256,Medical Assistants,医療助手,0.38,0.35,0.23,曝露レベル1
+3257,Environmental and Occupational Health Inspectors and Associates,環境・労働衛生検査員等,0.32,0.24,0.04,曝露なし
+3258,Ambulance Workers,救急搬送従事者,0.14,0.22,0.17,曝露なし
+3259,Health Associate Professionals Not Elsewhere Classified,その他の保健医療准専門職,0.26,0.3,0.15,最小限の曝露
+3311,Securities and Finance Dealers and Brokers,証券・金融取引仲介人,0.67,0.63,0.04,曝露レベル4
+3312,Credit and Loans Officers,信用・融資担当者,0.57,0.6,0.04,曝露レベル4
+3313,Accounting Associate Professionals,会計准専門職,0.48,0.49,0.13,曝露レベル2
+3314,"Statistical, Mathematical and Related Associate Professionals",統計・数学准専門職,0.48,0.57,0.1,曝露レベル3
+3315,Valuers and Loss Assessors,評価・損害査定員,0.39,0.45,0.19,曝露レベル2
+3321,Insurance Representatives,保険営業員,0.46,0.53,0.12,曝露レベル3
+3322,Commercial Sales Representatives,商業営業員,0.63,0.49,0.08,曝露レベル2
+3323,Buyers,仕入担当者,0.48,0.39,0.08,最小限の曝露
+3324,Trade Brokers,貿易仲介人,0.57,0.44,0.1,曝露レベル2
+3331,Clearing and Forwarding Aents,通関・貨物輸送代理人,0.46,0.57,0.09,曝露レベル3
+3332,Conference and Event Planners,会議・イベント企画者,0.51,0.48,0.14,曝露レベル2
+3333,Employment agents and contractors,職業紹介・人材請負業者,0.45,0.39,0.09,最小限の曝露
+3334,Real Estate Agents and Property Managers,不動産仲介・物件管理者,0.38,0.35,0.09,最小限の曝露
+3339,Business Services Agents Not Elsewhere Classified,その他の事業サービス代理人,0.52,0.44,0.12,曝露レベル2
+3341,Office Supervisors,事務監督者,0.41,0.43,0.11,曝露レベル2
+3342,Legal Secretaries,法律秘書,0.64,0.55,0.13,曝露レベル3
+3343,Administrative and Executive Secretaries,行政・役員秘書,0.58,0.54,0.14,曝露レベル3
+3344,Medical Secretaries,医療秘書,0.61,0.53,0.11,曝露レベル3
+3351,Customs and Border Inspectors,税関・国境検査官,0.32,0.32,0.14,最小限の曝露
+3352,Government Tax and Excise Officials,政府税務職員,0.46,0.49,0.12,曝露レベル2
+3353,Government Social Benefits Officials,政府社会給付担当職員,0.49,0.45,0.07,曝露レベル2
+3354,Government Licensing Officials,政府許認可担当職員,0.63,0.43,0.07,曝露レベル2
+3355,Police Inspectors and Detectives,警察捜査官・刑事,0.2,0.23,0.07,曝露なし
+3359,Government Regulatory AssociatePprofessionals Not Elsewhere Classified,その他の政府規制准専門職,0.41,0.36,0.1,最小限の曝露
+3411,Legal and Related Associate Professionals,法律准専門職,0.39,0.39,0.14,曝露レベル1
+3412,Social Work Associate Professionals,社会福祉准専門職,0.29,0.33,0.13,最小限の曝露
+3413,Religious Associate Professionals,宗教准専門職,0.22,0.12,0.07,曝露なし
+3421,Athletes and Sports Players,スポーツ選手,0.26,0.23,0.11,曝露なし
+3422,"Sports Coaches, Instructors and Officials",スポーツ指導者・審判員,0.36,0.37,0.12,最小限の曝露
+3423,Fitness and Recreation Instructors and Programme Leaders,フィットネス・娯楽指導員,0.38,0.25,0.07,曝露なし
+3431,Photographers,写真家,0.35,0.39,0.12,曝露レベル1
+3432,Interior Designers and Decorators,インテリアデザイナー・装飾家,0.38,0.37,0.08,最小限の曝露
+3433,"Gallery, Museum and Library Technicians",美術館・博物館・図書館技術員,0.44,0.37,0.2,曝露レベル1
+3434,Chefs,料理長,0.26,0.25,0.06,曝露なし
+3511,Information and Communications Technology Operations Technicians,情報通信技術運用技術員,0.54,0.43,0.13,曝露レベル2
+3512,Information and Communications Technology User Support Technicians,情報通信技術利用者支援技術員,0.46,0.47,0.19,曝露レベル2
+3513,Computer Network and Systems Technicians,コンピュータネットワーク・システム技術員,0.43,0.43,0.08,曝露レベル2
+3514,Web Technicians,ウェブ技術員,0.42,0.53,0.12,曝露レベル3
+3521,Broadcasting and Audio-visual Technicians,放送・視聴覚技術員,0.36,0.35,0.11,最小限の曝露
+3522,Telecommunications Engineering Technicians,通信工学技術員,0.35,0.45,0.04,最小限の曝露
+4110,General Office Clerks,一般事務員,0.68,0.6,0.1,曝露レベル4
+4120,Secretaries (general),一般秘書,0.64,0.58,0.1,曝露レベル3
+4131,Typists and Word Processing Operators,タイピスト・文書処理機器操作員,0.77,0.65,0.05,曝露レベル4
+4132,Data Entry Clerks,データ入力事務員,0.7,0.7,0.03,曝露レベル4
+4211,Bank Tellers and Related Clerks,銀行窓口事務員等,0.72,0.58,0.09,曝露レベル3
+4212,"Bookmakers, Croupiers and Related Gaming Workers",賭事受付・カジノ従事者等,0.52,0.45,0.19,曝露レベル2
+4213,Pawnbrokers and Money-lenders,質屋・貸金業者,0.52,0.48,0.06,曝露レベル2
+4214,Debt Collectors and Related Workers,債権回収員等,0.57,0.43,0.07,曝露レベル2
+4221,Travel Consultants and Clerks,旅行相談・事務員,0.74,0.56,0.07,曝露レベル3
+4222,Contact Centre Information Clerks,コールセンター案内事務員,0.72,0.58,0.06,曝露レベル3
+4223,Telephone Switchboard Operators,電話交換手,0.58,0.54,0.15,曝露レベル3
+4224,Hotel Receptionists,ホテル受付係,0.68,0.51,0.07,曝露レベル3
+4225,Inquiry Clerks,問い合わせ対応事務員,0.72,0.57,0.09,曝露レベル3
+4226,Receptionists (general),一般受付係,0.64,0.57,0.17,曝露レベル3
+4227,Survey and Market Research Interviewers,調査・市場調査面接員,0.71,0.55,0.16,曝露レベル3
+4229,Client Information Workers Not Elsewhere Classified,その他の顧客案内事務員,0.54,0.42,0.13,曝露レベル2
+4311,Accounting and Bookkeeping Clerks,会計・簿記事務員,0.69,0.64,0.07,曝露レベル4
+4312,"Statistical, Finance and Insurance Clerks",統計・金融・保険事務員,0.66,0.64,0.02,曝露レベル4
+4313,Payroll Clerks,給与事務員,0.62,0.61,0.08,曝露レベル4
+4321,Stock Clerks,在庫事務員,0.35,0.37,0.06,最小限の曝露
+4322,Production Clerks,生産事務員,0.6,0.44,0.06,曝露レベル2
+4323,Transport Clerks,運輸事務員,0.55,0.5,0.1,曝露レベル3
+4411,Library Clerks,図書館事務員,0.4,0.46,0.18,曝露レベル2
+4412,Mail Carriers and Sorting Clerks,郵便配達・仕分け員,0.48,0.41,0.15,曝露レベル2
+4413,"Coding, Proofreading and Related Clerks",符号化・校正事務員等,0.65,0.51,0.2,曝露レベル3
+4414,Scribes and Related Workers,代書人等,0.72,0.58,0.08,曝露レベル3
+4415,Filing and Copying Clerks,文書整理・複写事務員,0.44,0.37,0.17,曝露レベル1
+4416,Personnel Clerks,人事事務員,0.71,0.6,0.09,曝露レベル4
+4419,Clerical Support Workers Not Elsewhere Classified,その他の事務補助員,0.72,0.63,0.03,曝露レベル4
+5111,Travel Attendants and Travel Stewards,旅行・旅客乗務員,0.31,0.22,0.1,曝露なし
+5112,Transport Conductors,交通機関車掌,0.37,0.25,0.17,最小限の曝露
+5113,Travel Guides,旅行ガイド,0.41,0.32,0.11,最小限の曝露
+5120,Cooks,調理師,0.19,0.18,0.06,曝露なし
+5131,Waiters,給仕係,0.32,0.28,0.16,最小限の曝露
+5132,Bartenders,バーテンダー,0.22,0.26,0.12,曝露なし
+5141,Hairdressers,理美容師,0.22,0.17,0.18,曝露なし
+5142,Beauticians and Related Workers,美容施術者等,0.22,0.18,0.19,曝露なし
+5151,"Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishments",施設清掃・客室管理監督者,0.24,0.22,0.1,曝露なし
+5152,Domestic Housekeepers,家庭家事管理人,0.22,0.2,0.1,曝露なし
+5153,Building Caretakers,建物管理人,0.36,0.27,0.16,最小限の曝露
+5161,"Astrologers, Fortune-tellers and Related Workers",占星術師・占い師等,0.53,0.3,0.16,最小限の曝露
+5162,Companions and Valets,付き添い人・従者,0.13,0.22,0.05,曝露なし
+5163,Undertakers and Embalmers,葬儀・遺体処置従事者,0.11,0.17,0.17,曝露なし
+5164,Pet Groomers and Animal Care Workers,ペットトリマー・動物世話係,0.16,0.14,0.06,曝露なし
+5165,Driving Instructors,自動車運転指導員,0.38,0.2,0.03,曝露なし
+5169,Personal Services Workers Not Elsewhere Classified,その他の個人サービス従事者,0.12,0.21,0.07,曝露なし
+5211,Stall and Market Salespersons,露店・市場販売員,0.39,0.35,0.17,曝露レベル1
+5212,Street Food Salespersons,屋台食品販売員,0.18,0.22,0.11,曝露なし
+5221,Shopkeepers,小売店主,0.61,0.43,0.1,曝露レベル2
+5222,Shop Supervisors,店舗監督者,0.42,0.36,0.12,最小限の曝露
+5223,Shop Sales Assistants,店舗販売員,0.44,0.38,0.16,曝露レベル1
+5230,Cashiers and Ticket Clerks,レジ・切符販売員,0.26,0.39,0.14,曝露レベル1
+5241,Fashion and Other Models,ファッションモデル等,0.09,0.25,0.06,曝露なし
+5242,Sales Demonstrators,実演販売員,0.54,0.42,0.11,曝露レベル2
+5243,Door-to-door Salespersons,訪問販売員,0.48,0.46,0.18,曝露レベル2
+5244,Contact Centre Salespersons,コールセンター販売員,0.69,0.61,0.1,曝露レベル4
+5245,Service Station Attendants,給油所従事者,0.28,0.24,0.16,最小限の曝露
+5246,Food Service Counter Attendants,飲食カウンター係,0.19,0.24,0.13,曝露なし
+5311,Child Care Workers,保育従事者,0.21,0.19,0.09,曝露なし
+5312,Teachers' Aides,教員補助員,0.36,0.24,0.14,曝露なし
+5321,Health Care Assistants,医療介護助手,0.1,0.14,0.06,曝露なし
+5322,Home-based Personal Care Workers,在宅介護従事者,0.31,0.25,0.18,最小限の曝露
+5329,Personal Care Workers in Health Services Not Elsewhere Classified,その他の医療介護従事者,0.12,0.15,0.03,曝露なし
+5411,Fire Fighters,消防士,0.21,0.18,0.1,曝露なし
+5412,Police Officers,警察官,0.15,0.14,0.03,曝露なし
+5413,Prison Guards,刑務官,0.13,0.14,0.04,曝露なし
+5414,Security Guards,警備員,0.17,0.2,0.09,曝露なし
+5419,Protective Services Workers Not Elsewhere Classified,その他の保安サービス従事者,0.21,0.2,0.05,曝露なし
+6111,Field Crop and Vegetable Growers,畑作・野菜栽培従事者,0.17,0.18,0.12,曝露なし
+6112,Tree and Shrub Crop Growers,樹木・低木作物栽培従事者,0.18,0.17,0.11,曝露なし
+6113,"Gardeners, Horticultural and Nursery Growers",園芸・苗木栽培従事者,0.15,0.18,0.11,曝露なし
+6114,Mixed Crop Growers,複合作物栽培従事者,0.17,0.17,0.12,曝露なし
+6121,Livestock and Dairy Producers,畜産・酪農従事者,0.18,0.17,0.1,曝露なし
+6122,Poultry Producers,養鶏従事者,0.2,0.19,0.1,曝露なし
+6123,Apiarists and Sericulturists,養蜂・養蚕従事者,0.33,0.22,0.11,曝露なし
+6129,Animal Producers Not Elsewhere Classified,その他の動物飼育従事者,0.24,0.2,0.14,曝露なし
+6130,Mixed Crop and Animal Producers,耕種・畜産複合農業従事者,0.24,0.19,0.11,曝露なし
+6210,Forestry and Related Workers,林業従事者等,0.14,0.12,0.05,曝露なし
+6221,Aquaculture Workers,養殖従事者,0.22,0.22,0.15,曝露なし
+6222,Inland and Coastal Waters Fishery Workers,内水面・沿岸漁業従事者,0.24,0.17,0.1,曝露なし
+6223,Deep-sea Fishery Workers,遠洋漁業従事者,0.24,0.18,0.07,曝露なし
+6224,Hunters and Trappers,狩猟・わな猟従事者,0.09,0.09,0.03,曝露なし
+6310,Subsistence Crop Farmers,自給的耕種農業従事者,0.14,0.13,0.05,曝露なし
+6320,Subsistence Livestock Farmers,自給的畜産従事者,0.11,0.13,0.04,曝露なし
+6330,Subsistence Mixed Crop and Livestock Farmers,自給的耕種・畜産従事者,0.13,0.12,0.05,曝露なし
+6340,"Subsistence Fishers, Hunters, Trappers and Gatherers",自給的漁業・狩猟・採集従事者,0.1,0.12,0.05,曝露なし
+7111,House Builders,住宅建築従事者,0.15,0.14,0.07,曝露なし
+7112,Bricklayers and Related Workers,れんが積み職人等,0.1,0.09,0.01,曝露なし
+7113,"Stonemasons, Stone Cutters, Splitters and Carvers",石工・石材加工職人,0.12,0.11,0.02,曝露なし
+7114,"Concrete Placers, Concrete Finishers and Related Workers",コンクリート打設・仕上げ職人等,0.09,0.1,0.03,曝露なし
+7115,Carpenters and Joiners,大工・木工職人,0.13,0.13,0.02,曝露なし
+7119,Building Frame and Related Trades Workers Not Elsewhere Classified,その他の建築躯体工事職人,0.08,0.09,0.01,曝露なし
+7121,Roofers,屋根工,0.11,0.13,0.08,曝露なし
+7122,Floor Layers and Tile Setters,床張り・タイル張り職人,0.1,0.1,0.02,曝露なし
+7123,Plasterers,左官,0.12,0.11,0.01,曝露なし
+7124,Insulation Workers,断熱工,0.12,0.13,0.02,曝露なし
+7125,Glaziers,ガラス施工職人,0.1,0.14,0.0,曝露なし
+7126,Plumbers and Pipe Fitters,配管工,0.16,0.18,0.1,曝露なし
+7127,Air Conditioning and Refrigeration Mechanics,空調・冷凍設備整備工,0.18,0.21,0.11,曝露なし
+7131,Painters and Related Workers,塗装工等,0.12,0.13,0.04,曝露なし
+7132,Spray Painters and Varnishers,吹付塗装・ニス塗装工,0.13,0.12,0.0,曝露なし
+7133,Building Structure Cleaners,建築構造物清掃員,0.13,0.09,0.01,曝露なし
+7211,Metal Moulders and Coremakers,金属鋳型・中子製作工,0.11,0.13,0.01,曝露なし
+7212,Welders and Flame Cutters,溶接・ガス切断工,0.11,0.13,0.05,曝露なし
+7213,Sheet Metal Workers,板金工,0.21,0.21,0.09,曝露なし
+7214,Structural Metal Preparers and Erectors,鉄骨加工・組立工,0.12,0.11,0.02,曝露なし
+7215,Riggers and Cable Splicers,索具工・ケーブル接続工,0.14,0.13,0.03,曝露なし
+7221,"Blacksmiths, Hammersmiths and Forging Press Workers",鍛冶・鍛造工,0.16,0.17,0.05,曝露なし
+7222,Toolmakers and Related Workers,工具製作工等,0.21,0.2,0.1,曝露なし
+7223,Metal Working Machine Tool Setters and  Operators,金属工作機械設定・操作員,0.17,0.18,0.05,曝露なし
+7224,"Metal Polishers, Wheel Grinders and Tool Sharpeners",金属研磨・工具研削工,0.16,0.17,0.05,曝露なし
+7231,Motor Vehicle Mechanics and Repairers,自動車整備工,0.14,0.18,0.04,曝露なし
+7232,Aircraft Engine Mechanics and Repairers,航空機エンジン整備工,0.16,0.19,0.07,曝露なし
+7233,Agricultural and Industrial Machinery Mechanics and Repairers,農業・産業機械整備工,0.19,0.17,0.04,曝露なし
+7234,Bicycle and Related Repairers,自転車修理工等,0.09,0.13,0.02,曝露なし
+7311,Precision-instrument Makers and Repairers,精密機器製造・修理工,0.18,0.21,0.08,曝露なし
+7312,Musical Instrument Makers and Tuners,楽器製造・調律師,0.1,0.14,0.02,曝露なし
+7313,Jewellery and Precious Metal Workers,宝飾・貴金属加工職人,0.15,0.18,0.05,曝露なし
+7314,Potters and Related Workers,陶磁器職人等,0.19,0.18,0.07,曝露なし
+7315,"Glass Makers, Cutters, Grinders and Finishers",ガラス製造・切断・研磨工,0.22,0.19,0.06,曝露なし
+7316,"Sign Writers, Decorative Painters, Engravers and Etchers",看板制作・装飾塗装・彫刻工,0.24,0.18,0.08,曝露なし
+7317,"Handicraft Workers in Wood, Basketry and Related Materials",木材・かご等の手工芸職人,0.1,0.14,0.01,曝露なし
+7318,"Handicraft Workers in Textile, Leather and Related Materials",繊維・皮革等の手工芸職人,0.1,0.13,0.03,曝露なし
+7321,Pre-press Technicians,製版技術員,0.26,0.38,0.22,曝露レベル1
+7322,Printers,印刷工,0.22,0.25,0.11,曝露なし
+7323,Print Finishing and Binding Workers,印刷仕上げ・製本工,0.17,0.22,0.09,曝露なし
+7411,Building and Related Electricians,建築電気工事士等,0.18,0.19,0.06,曝露なし
+7412,Electrical Mechanics and Fitters,電気機器整備・組立工,0.14,0.17,0.05,曝露なし
+7413,Electrical Line Installers and Repairers,電線敷設・修理工,0.14,0.15,0.08,曝露なし
+7421,Electronics Mechanics and Servicers,電子機器整備・修理工,0.25,0.25,0.13,曝露なし
+7422,Information and Communications Technology Installers and Servicers,情報通信機器設置・保守工,0.16,0.24,0.14,曝露なし
+7511,"Butchers, Fishmongers and Related Food Preparers",食肉・魚介類加工職人等,0.14,0.13,0.03,曝露なし
+7512,"Bakers, Pastry-cooks and Confectionery Makers",パン・菓子製造職人,0.14,0.17,0.08,曝露なし
+7513,Dairy Products Makers,乳製品製造職人,0.16,0.22,0.17,曝露なし
+7514,"Fruit, Vegetable and Related Preservers",果物・野菜保存加工職人,0.1,0.15,0.04,曝露なし
+7515,Food and Beverage Tasters and Graders,食品・飲料試飲試食・格付け員,0.29,0.31,0.16,最小限の曝露
+7516,Tobacco Preparers and Tobacco Products Makers,たばこ加工・製造職人,0.14,0.14,0.06,曝露なし
+7521,Wood Treaters,木材処理工,0.21,0.22,0.15,曝露なし
+7522,Cabinet-makers and Related Workers,家具製作職人等,0.14,0.16,0.06,曝露なし
+7523,Woodworking Machine Tool Setters and Operators,木工機械設定・操作員,0.14,0.22,0.16,曝露なし
+7531,"Tailors, Dressmakers, Furriers and Hatters",仕立屋・洋裁・毛皮・帽子職人,0.13,0.15,0.05,曝露なし
+7532,Garment and Related Patternmakers and Cutters,衣服型紙製作・裁断工,0.28,0.17,0.04,曝露なし
+7533,"Sewing, Embroidery and Related Workers",縫製・刺繍職人等,0.12,0.12,0.02,曝露なし
+7534,Upholsterers and Related Workers,椅子張り職人等,0.16,0.18,0.09,曝露なし
+7535,"Pelt Dressers, Tanners and Fellmongers",毛皮・皮革なめし加工工,0.11,0.11,0.03,曝露なし
+7536,Shoemakers and Related Workers,靴製作職人等,0.15,0.17,0.06,曝露なし
+7541,Underwater Divers,潜水作業員,0.18,0.16,0.09,曝露なし
+7542,Shotfirers and Blasters,発破作業員,0.19,0.12,0.05,曝露なし
+7543,Product Graders and Testers (except Foods and Beverages),製品格付け・検査員（食品飲料除く）,0.4,0.31,0.11,最小限の曝露
+7544,Fumigators and Other Pest and Weed Controllers,燻蒸・害虫・雑草防除員,0.14,0.13,0.04,曝露なし
+7549,Craft and Related Workers not Elsewhere Classified,その他の技能工,0.08,0.14,0.01,曝露なし
+8111,Miners and Quarriers,鉱山・採石作業員,0.24,0.17,0.11,曝露なし
+8112,Mineral and Stone Processing Plant Operators,鉱物・石材処理設備操作員,0.21,0.21,0.1,曝露なし
+8113,Well Drillers and Borers and Related Workers,井戸掘削・穿孔作業員等,0.22,0.19,0.12,曝露なし
+8114,"Cement, Stone and Other Mineral Products Machine Operators",セメント・石材等製品機械操作員,0.22,0.23,0.11,曝露なし
+8121,Metal Processing Plant Operators,金属加工設備操作員,0.24,0.26,0.1,曝露なし
+8122,"Metal Finishing, Plating and Coating Machine Operators",金属仕上げ・めっき・被覆機械操作員,0.19,0.2,0.04,曝露なし
+8131,Chemical Products Plant and Machine Operators,化学製品設備・機械操作員,0.25,0.24,0.07,曝露なし
+8132,Photographic Products Machine Operators,写真製品機械操作員,0.31,0.27,0.06,曝露なし
+8141,Rubber Products Machine Operators,ゴム製品機械操作員,0.18,0.18,0.05,曝露なし
+8142,Plastic Products Machine Operators,プラスチック製品機械操作員,0.2,0.17,0.05,曝露なし
+8143,Paper Products Machine Operators,紙製品機械操作員,0.15,0.18,0.02,曝露なし
+8151,"Fibre Preparing, Spinning and Winding Machine Operators",繊維準備・紡績・巻取機械操作員,0.12,0.15,0.02,曝露なし
+8152,Weaving and Knitting Machine Operators,織物・編物機械操作員,0.15,0.16,0.03,曝露なし
+8153,Sewing Machine Operators,ミシン操作員,0.15,0.15,0.03,曝露なし
+8154,"Bleaching, Dyeing and Fabric Cleaning Machine Operators",漂白・染色・繊維洗浄機械操作員,0.22,0.21,0.15,曝露なし
+8155,Fur and Leather Preparing Machine Operators,毛皮・皮革準備機械操作員,0.15,0.15,0.02,曝露なし
+8156,Shoemaking and Related Machine Operators,製靴機械操作員等,0.13,0.16,0.02,曝露なし
+8157,Laundry Machine Operators,洗濯機械操作員,0.12,0.16,0.03,曝露なし
+8159,"Textile, Fur and Leather Products Machine Operators Not Elsewhere Classified",その他の繊維・毛皮・皮革製品機械操作員,0.18,0.16,0.01,曝露なし
+8160,Food and Related Products Machine Operators,食品等製造機械操作員,0.16,0.15,0.03,曝露なし
+8171,Pulp and Papermaking Plant Operators,パルプ・製紙設備操作員,0.36,0.28,0.14,最小限の曝露
+8172,Wood Processing Plant Operators,木材加工設備操作員,0.18,0.14,0.05,曝露なし
+8181,Glass and Ceramics Plant Operators,ガラス・陶磁器設備操作員,0.14,0.17,0.06,曝露なし
+8182,Steam Engine and Boiler Operators,蒸気機関・ボイラー操作員,0.23,0.2,0.04,曝露なし
+8183,"Packing, Bottling and Labelling Machine Operators",包装・瓶詰め・ラベル貼付機械操作員,0.23,0.22,0.01,曝露なし
+8211,Mechanical Machinery Assemblers,機械組立工,0.31,0.27,0.17,最小限の曝露
+8212,Electrical and Electronic Equipment Assemblers,電気・電子機器組立工,0.36,0.28,0.19,最小限の曝露
+8219,Assemblers Not Elsewhere Classified,その他の組立工,0.35,0.32,0.17,最小限の曝露
+8311,Locomotive Engine Drivers,機関車運転士,0.26,0.2,0.08,曝露なし
+8312,"Railway Brake, Signal and Switch Operators",鉄道制動・信号・転轍操作員,0.22,0.17,0.04,曝露なし
+8321,Motorcycle Drivers,二輪車運転者,0.26,0.25,0.17,最小限の曝露
+8322,"Car, Taxi and Van Drivers",乗用車・タクシー・バン運転者,0.24,0.28,0.23,曝露レベル1
+8331,Bus and Tram Drivers,バス・路面電車運転者,0.2,0.18,0.06,曝露なし
+8332,Heavy Truck and Lorry Drivers,大型トラック運転者,0.23,0.24,0.22,最小限の曝露
+8341,Mobile Farm and Forestry Plant Operators,農林業用移動機械操作員,0.12,0.12,0.03,曝露なし
+8342,Earthmoving and Related Plant Operators,土工機械操作員等,0.12,0.13,0.02,曝露なし
+8343,"Crane, hoist and related plant operators",クレーン・巻上機操作員等,0.16,0.18,0.03,曝露なし
+8344,Lifting Truck Operators,フォークリフト運転者,0.32,0.2,0.1,曝露なし
+8350,Ships' Deck Crews and Related Workers,船舶甲板員等,0.12,0.14,0.02,曝露なし
+9111,Domestic Cleaners and Helpers,家庭清掃・家事補助員,0.14,0.14,0.08,曝露なし
+9112,"Cleaners and Helpers in Offices, Hotels and Other Establishments",事務所・ホテル等清掃・補助員,0.1,0.12,0.02,曝露なし
+9121,Hand Launderers and Pressers,手洗い洗濯・アイロン作業員,0.11,0.14,0.03,曝露なし
+9122,Vehicle Cleaners,車両清掃員,0.11,0.09,0.01,曝露なし
+9123,Window Cleaners,窓清掃員,0.1,0.11,0.03,曝露なし
+9129,Other Cleaning Workers,その他の清掃員,0.12,0.1,0.01,曝露なし
+9211,Crop Farm Labourers,耕種農業労務員,0.1,0.09,0.02,曝露なし
+9212,Livestock Farm Labourers,畜産労務員,0.12,0.12,0.03,曝露なし
+9213,Mixed Crop and Livestock Farm Labourers,耕種・畜産複合農業労務員,0.1,0.11,0.03,曝露なし
+9214,Garden and Horticultural Labourers,園芸労務員,0.1,0.12,0.02,曝露なし
+9215,Forestry Labourers,林業労務員,0.11,0.09,0.02,曝露なし
+9216,Fishery and Aquaculture Labourers,漁業・養殖労務員,0.1,0.11,0.03,曝露なし
+9311,Mining and Quarrying Labourers,鉱山・採石労務員,0.13,0.11,0.02,曝露なし
+9312,Civil Engineering Labourers,土木労務員,0.1,0.09,0.02,曝露なし
+9313,Building Construction Labourers,建築労務員,0.1,0.09,0.02,曝露なし
+9321,Hand Packers,手作業包装員,0.13,0.2,0.05,曝露なし
+9329,Manufacturing Labourers Not Elsewhere Classified,その他の製造労務員,0.1,0.12,0.02,曝露なし
+9331,Hand and Pedal Vehicle Drivers,手押し・足踏み車両運転者,0.15,0.21,0.08,曝露なし
+9332,Drivers of Animal-drawn Vehicles and Machinery,動物牽引車両・機械運転者,0.11,0.13,0.08,曝露なし
+9333,Freight Handlers,貨物取扱労務員,0.17,0.14,0.03,曝露なし
+9334,Shelf Fillers,商品棚補充員,0.2,0.2,0.1,曝露なし
+9411,Fast Food Preparers,ファストフード調理員,0.12,0.18,0.05,曝露なし
+9412,Kitchen Helpers,厨房補助員,0.08,0.13,0.02,曝露なし
+9510,Street and Related Service Workers,街頭サービス従事者等,0.28,0.18,0.09,曝露なし
+9520,Street Vendors (excluding Food),街頭販売員（食品除く）,0.16,0.2,0.1,曝露なし
+9611,Garbage and Recycling Collectors,ごみ・資源回収員,0.1,0.09,0.02,曝露なし
+9612,Refuse Sorters,廃棄物選別員,0.14,0.18,0.11,曝露なし
+9613,Sweepers and Related Labourers,道路清掃労務員等,0.1,0.09,0.03,曝露なし
+9621,"Messengers, Package Deliverers and Luggage Porters",使送・荷物配達・手荷物運搬員,0.28,0.37,0.19,曝露レベル1
+9622,Odd Job Persons,雑務作業員,0.09,0.11,0.03,曝露なし
+9623,Meter Readers and Vending-machine Collectors,検針・自動販売機集金員,0.36,0.38,0.21,曝露レベル1
+9624,Water and Firewood Collectors,水・薪採集員,0.11,0.09,0.03,曝露なし
+9629,Elementary Workers Not Elsewhere Classified,その他の単純労務員,0.38,0.29,0.14,最小限の曝露
