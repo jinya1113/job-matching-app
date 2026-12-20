@@ -1,0 +1,61 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>適職マッチング ｜ 30分類の配点と検証</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;font:15px/1.65 "Noto Sans CJK JP","Yu Gothic",sans-serif;color:#18344a}main,header>div{max-width:1180px;margin:auto;padding:20px}header{background:#102d40;color:white}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(21px,4vw,30px)}h2{font-size:20px}h3{font-size:16px}small,p{color:#536b7e}header small{color:#8de3cb;letter-spacing:2px}button,select{cursor:pointer;font:inherit;color:inherit;border:1px solid #ccd9de;border-radius:8px;padding:8px 12px;background:white;max-width:100%}button:hover,button.on{color:white;background:#10776c;border-color:#10776c}nav,.line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav{margin:0 0 16px}article{background:white;border:1px solid #dde6ea;padding:18px;border-radius:14px;margin-bottom:14px}b,strong{color:#096b64}summary{cursor:pointer;font-weight:700;padding:8px 0}details{border-top:1px solid #e1e9eb;padding:6px 0}.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;align-items:start}.sticky{position:sticky;top:8px;max-height:95vh;overflow:auto}.bar{height:6px;background:#e5edf0;margin:4px 0 12px;border-radius:4px}.bar div{height:100%;background:#16a18c;border-radius:4px}.row{display:flex;justify-content:space-between;gap:10px}.row b{white-space:nowrap}.tag{background:#e1f4ed;padding:4px 7px;border-radius:6px;font-size:13px}.t1{background:#e5eefb}.t2{background:#f9edd6}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:9px;border-bottom:1px solid #e0e7ef}th{background:#e9eff3;white-space:nowrap}input{accent-color:#138a79;width:100%}label{display:grid;grid-template-columns:140px 1fr 25px;align-items:center;gap:10px;border-bottom:1px solid #eef2f4;padding:8px 0}label small{display:block;font-size:11px}#notice{padding:10px 0;font-size:13px;color:#586b7e}footer{font-size:12px;color:#51697a}select{max-width:100%;width:100%;margin:4px 0 10px}.matrix td{min-width:45px}.matrix th:first-child,.matrix td:first-child{position:sticky;left:0;min-width:180px;background:white}.matrix th{writing-mode:vertical-rl;white-space:nowrap}.matrix th:first-child{writing-mode:horizontal-tb}.matrix{font-size:12px}.matrix thead{position:sticky;top:0;z-index:2}
+@media(max-width:760px){main,header>div{padding:12px}article{padding:13px}.grid{display:flex;flex-direction:column}.grid>*{width:100%}.sticky{position:static;order:-1;max-height:370px}nav button{font-size:13px;padding:7px}td,th{padding:7px}label{grid-template-columns:120px 1fr 22px}.matrix td:first-child,.matrix th:first-child{min-width:112px}body{font-size:14px}}
+article{min-width:0}nav button{min-height:44px}small{line-height:1.6}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}.metric{background:#edf6f3;border-radius:12px;padding:16px}.metric b{display:block;font-size:clamp(18px,3vw,26px)}.old{background:#eaf0f6}.old b{color:#405970}.flag{color:#804808;background:#fff2db;padding:8px 12px;border-radius:6px;margin:6px 0}.compare{display:grid;grid-template-columns:70px 1fr 60px;align-items:center;gap:8px;margin-top:12px}.meter{height:9px;background:#e9f0f4;border-radius:6px;overflow:hidden}.meter div{height:100%;background:#62829d}.meter .fresh{background:#118375}.stats{max-width:860px;margin:auto}.row span{overflow-wrap:anywhere}#rank details{margin-bottom:14px}#rank h3{margin:0}#rank summary{font-size:13px;color:#226863}#rank small{display:block} @media(max-width:520px){.metric{padding:10px}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav button{padding:6px}.pair{gap:8px}input{min-height:32px}td,th{font-size:12px}} </style>
+<header><div><small>CAREER MATCH　/　設計版 02　/　⑩</small><h1>適職マッチングの検証</h1>30大分類・95中分類 ｜ 配点を開き、初版と新案の順位を比較できます。</div></header>
+<main><nav id="nav"></nav><div id="body"></div><footer>出典　分類ごとの数値割り当て.csv（大分類ID・中分類IDと名称）｜ 配点は独自の設計案。求人倍率・AI曝露度・job tag は採点に不使用。入力はブラウザ内でのみ計算します。</footer></main>
+<script>
+const D=__JSON__, A=D.axes,K=Object.keys(A),G=Object.keys(D.names).sort(),R=D.rows,$=s=>document.getElementById(s),B=['仕事内容への関心','得意分野','環境の許容度'],F=v=>v.toFixed(2),label=g=>g+'　'+D.names[g];
+let x={},sel='15',ex='15-01',tab=0;
+function fill(r){K.forEach(k=>x[k]=2);r.f.forEach(([k],i)=>x[k]=[10,9,8,7,6,8,7,6,8,6][i]);ex=r.k}
+fill(R.find(r=>r.k===ex))
+function calc(old=false){return G.map(g=>{
+ let list=(old?D.old:R).filter(r=>r.g===g).map(r=>({...r,v:r.f.reduce((a,[k,p,t])=>a+p*Math.min(1,x[k]/t),0)})).sort((a,b)=>b.v-a.v);
+ let avg=list.reduce((a,r)=>a+r.v,0)/list.length,m=list[0].v;
+ let s=old ? .75*m+.25*avg:m+D.temp*Math.log(list.reduce((a,r)=>a+Math.exp((r.v-m)/D.temp),0)/list.length);
+ return {g,list,avg,s:+s.toFixed(6)}}).sort((a,b)=>b.s-a.s)}
+function go(i){tab=i;$('nav').innerHTML=['配点一覧','順位を試す','30分類を比較','検証結果','計算方法'].map((s,j)=>'<button class="'+(j===i?'on':'')+'" onclick="go('+j+')">'+s+'</button>').join('');[view,sim,matrix,test,method][i]();window.scrollTo(0,0)}
+function opts(){return G.map(g=>'<option value="'+g+'" '+(sel===g?'selected':'')+'>'+label(g)+'</option>').join('')}
+function use(k){fill(R.find(r=>r.k===k));go(1)}
+function view(){let a=D.mat[G.indexOf(sel)],idx=K.map((k,i)=>i).sort((i,j)=>a[j]-a[i]).filter(i=>a[i]>0).slice(0,6);
+$('body').innerHTML='<article><h2>職種ごとのポイント（新案）</h2><select aria-label="大分類" onchange="sel=this.value;view()">'+opts()+'</select><h3>この分類の考え方</h3><p>'+D.reason[G.indexOf(sel)]+'</p><p>関心70点・得意分野20点・環境許容10点。各要素の右側は配点で、括弧内はその配点を満額取れる入力値です。入力は0〜10です。</p><div class="line">'+B.map((s,i)=>'<span class="tag t'+i+'">'+s+'</span>').join('')+'</div></article><div class="grid"><div>'+R.filter(r=>r.g===sel).map(r=>'<article><small>'+r.k+'</small><h3>'+r.n+'</h3>'+(D.changes[r.k]?'<p class=flag>'+D.changes[r.k]+'</p>':'')+B.map((b,i)=>'<div class="line" style="margin-bottom:10px">'+r.f.filter(([k])=>A[k].b===i).map(([k,p,t])=>'<span class="tag t'+i+'">'+A[k].name+' <b>'+p+'点</b>（'+t+'）</span>').join('')+'</div>').join('')+'<button onclick="use(\''+r.k+'\')">この例で順位を計算 →</button></article>').join('')+'</div><article class="sticky"><h3>大分類の平均配点・上位6要素</h3><p>中分類ごとの配点を単純平均した概要です。実際の順位には最も合う中分類を強く反映します。</p>'+idx.map(i=>bar(A[K[i]].name,a[i],28)).join('')+'<small>大分類の得点 ＝ 高得点を強く反映する指数平均（係数 5.5）</small></article></div>'}
+function bar(n,v,m){return '<div class="row"><span>'+n+'</span><b>'+F(v)+' 点</b></div><div class="bar"><div style="width:'+v/m*100+'%"></div></div>'}
+function sim(){
+$('body').innerHTML='<article><h2>入力値を動かして順位を確認</h2><select aria-label="入力例" onchange="use(this.value)">'+R.map(r=>'<option value="'+r.k+'" '+(ex===r.k?'selected':'')+'>'+r.k+'　'+r.n+'</option>').join('')+'</select><div class="line"><button onclick="use(ex)">例に戻す</button><button onclick="K.forEach(k=>x[k]=5);sim()">全項目を5にする</button></div><div id="notice"></div></article><div class="grid"><article>'+B.map((s,i)=>'<details open><summary>'+s+'</summary>'+K.filter(k=>A[k].b===i).map(k=>'<label><span>'+A[k].name+'<small>'+A[k].desc+'</small></span><input type="range" min="0" max="10" value="'+x[k]+'" oninput="x[\''+k+'\']=+this.value;this.nextElementSibling.textContent=this.value;update()"><b>'+x[k]+'</b></label>').join('')+'</details>').join('')+'</article><article id="rank" class="sticky"></article></div>';update()}
+function update(){
+ let a=calc(),o=calc(true),q=a[0],same=a.every(z=>z.s===q.s),gap=q.s-a[1].s;
+ $('notice').textContent=same?'全分類が同点のため推薦を保留します。':gap<3?'上位の差は3点未満です。候補を見比べてください。':'首位と次点の差　'+F(gap)+'点';
+ const at=(arr,z)=>arr.findIndex(y=>y.s===z.s)+1;
+ $('rank').innerHTML=same?'<h3>全分類が同点　'+F(q.s)+'点</h3>':'<h3>新案の順位</h3><p>同じ入力で初版の順位も比較</p>'+a.map((z,i)=>{
+ let prev=o.find(m=>m.g===z.g),r=z.list[0],rank=at(a,z);
+ let flag=r.f.filter(([k])=>A[k].b===2&&x[k]<=D.low).map(([k])=>A[k].name);
+ return bar(rank+'位　'+label(z.g),z.s,100)+'<small>初版 '+at(o,prev)+'位 ／ '+F(prev.s)+'点</small><small>最高点の一例　'+r.n+'（'+F(r.v)+'点）</small>'+
+ (flag.length&&rank<=3?'<div class="flag">この例で確認したい環境　'+flag.join('・')+'</div>':'')+
+ '<details><summary>中分類と得点の内訳</summary>'+z.list.map(d=>'<p>'+d.n+'　'+F(d.v)+'点</p>').join('')+'<b>最高点の一例での獲得点</b>'+r.f.map(([k,p,t])=>'<div class="row">'+A[k].name+'<b>'+F(p*Math.min(1,x[k]/t))+' / '+p+'</b></div>').join('')+'</details>'}).join('')
+}
+function matrix(){let ii=K.map((k,i)=>i);$('body').innerHTML='<article><h2>30分類 × 45要素</h2><p>各大分類の平均配点です。濃い色ほど配点が高く、空欄は0点です。横にスクロールできます。</p><div class="scroll" style="max-height:65vh"><table class="matrix"><thead><tr><th>大分類</th>'+K.map(k=>'<th>'+A[k].name+'</th>').join('')+'</tr></thead>'+G.map((g,j)=>'<tr><td>'+label(g)+'</td>'+D.mat[j].map(v=>'<td style="background:rgba(20,166,143,'+Math.min(.64,v/28)+')">'+(v?v.toFixed(1):'')+'</td>').join('')+'</tr>').join('')+'</table></div></article>'}
+function test(){
+ const st=D.stats, m=st.sizes, span=q=>Math.max(...q)-Math.min(...q);
+ $('body').innerHTML=`<div class="stats"><article><small>初版と新案の比較　／　同じ無作為入力 60,000件</small>
+ <h2>中分類の数による首位率の差</h2><p>30の大分類を、含まれる中分類の数で5組に分けました。各組の平均首位率の最大値と最小値の差を比べます。</p>
+ <div class="pair"><div class="metric old">初版の差<b>${F(span(m[0]))} ポイント</b></div><div class="metric">新案の差<b>${F(span(m[1]))} ポイント</b></div></div>
+ ${[0,1,2,3,4].map(i=>`<div class="compare"><strong>${i+1}個</strong><div class="meter"><div style="width:${m[0][i]*20}%"></div></div><span>${F(m[0][i])}%</span><span></span><div class="meter"><div class="fresh" style="width:${m[1][i]*20}%"></div></div><b>${F(m[1][i])}%</b></div>`).join('')}
+ <p style="margin-top:16px">上段が初版、下段が新案。目盛りは0〜5%。各要素を0〜10の整数から独立に選び、同率首位は該当する大分類の数で按分しました。個別の大分類には差が残ります。</p>
+ <details><summary>30大分類の首位率を見る</summary><table><tr><th>大分類</th><th>初版</th><th>新案</th></tr>${D.summary.map(([g,n,c,u,v])=>`<tr><td>${label(g)}</td><td>${F(u)}%</td><td>${F(v)}%</td></tr>`).join('')}</table></details></article>
+ <article><h2>順位はどれくらい変わるか</h2><p>初版から新案に切り替えると、無作為入力の${F(st.change)}%で首位が交代しました。新案で関心・得意・環境を70・20・10点から60・30・10点に変えると、${F(st.sens[0][2])}%で交代します。</p>
+ <h3>人工的な入力を少しずつ変えた場合</h3><p>各中分類に合うよう作った95例に、標準偏差2のばらつきを各500回加えました。表は想定の大分類が単独首位になった割合です。</p>
+ <table><tr><th>入力の元</th><th>初版で採点</th><th>新案で採点</th></tr>${st.tests.filter(t=>t[1]==='変動').map(t=>`<tr><td>${t[0]}</td><td>${F(100*t[3]/t[2])}%</td><td>${F(100*t[5]/t[2])}%</td></tr>`).join('')}</table>
+ <p class="flag">実際の人に合うかは未検証です。数値はシミュレーションの結果です。</p></article></div>`;
+}
+function method(){
+ $('body').innerHTML=`<div class="stats"><article><h2>どうやって推薦順位を決めるか</h2>
+ <h3>1　45要素のうち、各職種に関わる10要素を採点</h3><p>関心5項目に24・18・13・9・6点、得意分野3項目に9・7・4点、環境2項目に6・4点を配分します。名称から推定した独自の配点です。</p>
+ <p>得点は配点 × 入力値 ÷ 満点になる入力値。配点が上限です。配点9点、満点目安8、入力6なら6.75点です。</p>
+ <h3>2　95中分類を30大分類にまとめる</h3><p>初版は最高点を75％、平均点を25％反映していました。新案は高い点を重視しつつ、中分類の数で割ってから元の尺度に戻します。全て同じ点なら、そのままの点が出ます。</p>
+ <p><b>計算式</b>　5.5 × ln［exp（各中分類の点 ÷ 5.5）の平均］</p><p>たとえば80点と60点の組は約76.33点です。係数5.5は人工データで比較して選んだ暫定値です。</p>
+ <h3>3　比較する</h3><p>小数第6位で同点は同順位です。上位3位に入る職種の最高点の例で、環境の許容度が2以下なら確認を促します。資格や採用見込みは判定しません。</p>
+ <p>一つの中分類に異なる仕事が含まれる場合があります。例として19-01は地域保健と医療助手、救急搬送を含みます。具体的な職場ごとの負担は別途確認してください。</p></article></div>`;
+}
+go(3)
+</script></html>
