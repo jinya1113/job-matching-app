@@ -1,0 +1,44 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>30分類の適職推薦｜設計の根拠と検証</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;background:#edf2f3;color:#142e44;font:14px/1.6 'Noto Sans CJK JP',sans-serif}section{margin:auto;background:white;width:210mm;height:297mm;padding:14mm 16mm;position:relative;break-after:page}section:last-child{break-after:auto}header,footer{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.06em;color:#107369;font-weight:700;border-bottom:2px solid #107369;padding-bottom:7px}footer{position:absolute;bottom:10mm;left:16mm;right:16mm;border:0;border-top:1px solid #bdcdcf;padding-top:8px;color:#496073;font-size:11px}h1{font-size:26px;margin:15px 0 8px}h2{font-size:17px;margin:16px 0 6px}p{margin:5px 0 9px}aside{background:#eaf6f2;padding:12px 16px;border-left:4px solid #108678;margin:11px 0}b,a{color:#056b61}table{width:100%;border-collapse:collapse;margin:8px 0 10px;font-size:13px;line-height:1.55}td,th{padding:7px 9px;border-bottom:1px solid #d2dfe2;text-align:left;vertical-align:top}th{background:#1d4055;color:white}tr:nth-child(odd) td{background:#f3f7f9}td:first-child{white-space:nowrap;font-weight:bold}small,.ref{color:#475e71;font-size:12px;line-height:1.55}.ref p{padding-left:24px;text-indent:-24px;margin:7px 0}a{text-underline-offset:2px}
+section:first-of-type{font-size:13.5px;line-height:1.55}section:first-of-type h2{margin-top:13px}section:first-of-type td{padding:5px 9px}</style>
+<section><header>適職マッチング　／　グループ発表用資料<span>設計と計算　 01</span></header>
+<h1>30分類の推薦順位をどう決めるか</h1>
+<aside><b>発表での説明例</b><br>仕事内容への関心、本人が得意と感じること、受け入れられる仕事環境を数値化し、職種ごとに重みを変えて集計します。95の中分類を採点し、30の大分類で推薦順位を表示します。得点は進路の候補を比較するための目安です。</aside>
+<h2>実際に使ったデータ</h2>
+<p>グループ資料「分類ごとの数値割り当て.csv」の大分類と中分類のID・名称を使用しました。95行に重複のないISCOコードが427件あります。30大分類・95中分類は本プロジェクトの集約区分です。元職種数は就業者数を表さないため、重みに使っていません。［6］</p>
+<p>45要素と配点は、ChatGPTが分類名から仕事内容を推定して作成した設計案です。job tagの数値・求人倍率・AI曝露度は採点に含めていません。質問はまだ作成していません。</p>
+<h2>なぜ三つに分けたのか</h2>
+<table><tr><th>領域と要素数</th><th>採用数・配点</th><th>設計上の理由</th></tr>
+<tr><td>仕事内容への関心（29）</td><td>5個・70点<br>28＋19＋13＋7＋3</td><td>同じ対人職でも、販売・実演・商談のどれをしたいかで候補を分ける。</td></tr>
+<tr><td>得意分野（10）</td><td>3個・20点<br>10＋6＋4</td><td>説明や数量処理などを考慮する。自己評価の影響が強くなりすぎないようにした。</td></tr>
+<tr><td>環境の許容度（6）</td><td>2個・10点<br>6＋4</td><td>身体活動や対人接触などを考慮する。勤務先によって差があるため比重を抑えた。</td></tr></table>
+<h2>計算例　実演・商品紹介販売職（15-01）</h2>
+<p>中分類ごとに45要素から10要素を選び、加重和法で集計します。［5］ 各入力は0〜10。採点外の35要素はその中分類の得点に影響しません。</p>
+<aside><b>要素の得点 ＝ 配点 × min（入力値 ÷ 満点に達する値, 1）</b><br>たとえば読解・表現が4なら、10 × 4 ÷ 8 ＝ 5点。入力が8以上なら満点の10点です。関心の満点目安はすべて10、得意分野は順に8・7・6、環境は8・6です。</aside>
+<p>発信・実演10、商品販売9、創作・表現8、接客・案内7、他はすべて4とすると、関心59.40点、得意分野11.10点、環境5.67点。途中で丸めずに合計すると<b>76.16点</b>です。</p>
+<h2>大分類得点 ＝ 中分類の最高点 × 75% ＋ 平均点 × 25%</h2>
+<p>一つの専門分野に強い興味がある人も候補に残し、同時に分類全体との相性も加味します。中分類が80・60・40点なら大分類は75点。大分類15は中分類が一つなので76.16点のままです。今回の入力では15が1位、10が68.65点で2位、14が67.66点で3位です。</p>
+<footer>再現先　match30.zip 内の engine.py、points.csv、compare.csv 第2例<span>1 / 2</span></footer></section>
+<section><header>適職マッチング　／　グループ発表用資料<span>検証と参考文献　 02</span></header>
+<h1>配点を変えると、推薦はどう変わるか</h1>
+<p>45要素を各0〜10の整数から独立かつ一様に選んだ同じ6万件で、配点を変えて首位を比較しました。領域内の配点比率は固定し、基準と首位が一つも重ならない場合を「変更」と数えました。</p>
+<table><tr><th>関心・得意・環境</th><th>基準からの変更</th><th>首位が変わった割合</th></tr>
+<tr><td>70・20・10</td><td>現行の基準</td><td>—</td></tr>
+<tr><td>60・30・10</td><td>関心から得意へ10点</td><td>20.97%</td></tr>
+<tr><td>80・10・10</td><td>得意から関心へ10点</td><td>21.04%</td></tr>
+<tr><td>60・20・20</td><td>関心から環境へ10点</td><td>23.79%</td></tr>
+<tr><td>70・20・10</td><td>最高点の比重を75%から65%へ</td><td>7.00%</td></tr></table>
+<h2>第1版の動作検証と限界</h2>
+<p>全95中分類に合う入力例を作り、対応する大分類が95例すべてで単独1位になることを確認しました。各例に標準偏差2の正規乱数を加えて500回ずつ試すと、47,500件中46,421件で首位を維持しました。<b>97.73%は設定した例に対する順位の安定性です。</b></p>
+<p>無作為入力での1位割合は1.45〜5.61%でした。実際の適性や職業分布とは比較できません。次の検証では結果を見る前に協力者が関心を持つ職種を選び、推薦上位3件との一致と理由を調べます。配点調整に使った人と、評価に使う人を分けます。</p>
+<aside><b>参考研究で説明できる範囲</b><br>個人と仕事の適合や、興味と成果の関連を考える研究［1–2］、職業情報を複数の側面に分ける公開例［3–4］を設計後に照合しました。45要素や比率は独自の仮定で、最適性は未検証です。現行版にホランドのRIASECの6尺度は採用していません。</aside>
+<h2>参考文献・資料　<small>各リンクから原典を確認できます</small></h2>
+<div class="ref">
+<p>[1] Kristof-Brown, A. L., Zimmerman, R. D., &amp; Johnson, E. C. (2005). <a href="https://doi.org/10.1111/j.1744-6570.2005.00672.x">Consequences of Individuals’ Fit at Work: A Meta-Analysis of Person–Job, Person–Organization, Person–Group, and Person–Supervisor Fit.</a> <i>Personnel Psychology, 58</i>(2), 281–342.</p>
+<p>[2] Nye, C. D., Su, R., Rounds, J., &amp; Drasgow, F. (2012). <a href="https://doi.org/10.1177/1745691612449021">Vocational Interests and Performance: A Quantitative Summary of Over 60 Years of Research.</a> <i>Perspectives on Psychological Science, 7</i>(4), 384–403.</p>
+<p>[3] 厚生労働省　<a href="https://shigoto.mhlw.go.jp/User/about_ability">job tag「しごと能力プロフィールの数値説明ページ」</a>　職業情報の項目と尺度。</p>
+<p>[4] National Center for O*NET Development. <a href="https://www.onetcenter.org/content.html">The O*NET Content Model.</a>　人と仕事内容の分類例。</p>
+<p>[5] Department for Communities and Local Government (2009). <a href="https://www.gov.uk/government/publications/multi-criteria-analysis-manual-for-making-government-policy">Multi-criteria analysis: a manual.</a> 第6章、特にp.65の加重和。推薦用の配点は本プロジェクト独自。</p>
+<p>[6] International Labour Organization. <a href="https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/">International Standard Classification of Occupations (ISCO).</a>　分類体系の確認用。今回の30分類への対応はグループ資料による。</p>
+</div><footer>追加集計　乱数シード 20261214　｜　原典とグループ資料を区別して記載<span>2 / 2</span></footer></section></html>
