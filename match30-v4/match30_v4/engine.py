@@ -1,12 +1,12 @@
-"""30分類 ⑩ v2。実行時依存は Python 標準ライブラリのみ。"""
+"""30分類 v4。実行時依存は Python 標準ライブラリのみ。"""
 import csv
 import math
 from pathlib import Path
 from numbers import Real
 
 ROOT = Path(__file__).resolve().parent
-POINTS = ((24, 18, 13, 9, 6), (9, 7, 4), (6, 4))
-TARGETS = ((10,)*5, (8, 7, 6), (8, 6))
+POINTS = ((20, 15, 11, 8, 6), (10, 8, 7), (9, 6))
+TARGETS = ((10,)*5, (10,)*3, (10,)*2)
 TEMP = 5.5
 LOW = 2
 

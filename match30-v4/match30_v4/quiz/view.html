@@ -1,0 +1,265 @@
+<style>
+body,html{margin:0;background:#f6f7f2!important}body>.container-fluid{padding:0!important}#day{--paper:#fff;--fg:#143e39;--muted:#526e67;--teal:#086758;--line:#d6e3db;--wash:#e3f2e8;color:var(--fg);font:16px/1.72 "Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif;min-height:100vh;letter-spacing:.015em;font-feature-settings:"palt" 0;overflow-wrap:anywhere}#day *{box-sizing:border-box}#day h1,#day h2,#day h3,#day p,#day dl,#day dd{margin:0;color:inherit}#day h1,#day h2,#day h3{font-weight:750;line-height:1.52}#day p{color:var(--muted)}#day button{cursor:pointer;border:0;color:inherit;background:none;font:inherit;touch-action:manipulation;padding:0}#day button:disabled{opacity:.45}#day :focus-visible{outline:3px solid #be7100;outline-offset:3px}#day .navy{display:flex;align-items:center;justify-content:space-between;padding:26px 0 24px}#day .frame{width:min(1040px,92%);margin:auto}#day .brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;letter-spacing:.07em}#day .pill{display:inline-flex;gap:7px;align-items:center;font-size:14px;font-weight:bold;min-height:42px;padding:5px 14px;border-radius:24px;border:1px solid #cadbd1;background:#ffffffa1}#day .help{border:1.5px solid currentColor;border-radius:50%;text-align:center;line-height:16px;width:18px;height:18px;font:700 13px/16px Arial}
+#day .cover{position:relative;border-radius:28px;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#e5f3ef 18%,#ceebea 78%);min-height:489px;display:flex;align-items:center}#day .scenery{position:absolute;right:0;bottom:0;width:64%;height:100%;z-index:-1}#day .covertext{padding:54px 0 64px 6.2%;width:60%}#day .eyebrow{font-weight:750;font-size:14px;display:flex;align-items:center;color:var(--teal);letter-spacing:.11em;gap:9px;margin-bottom:18px}#day .eyebrow:before{content:'';width:26px;height:2px;background:currentColor}#day .cover h1{font-size:clamp(36px,4.25vw,52px);line-height:1.4;letter-spacing:.02em;color:#103e36;margin-bottom:19px}#day .highlight{background:linear-gradient(transparent 78%,#ffe597 78%,#ffe597 96%,transparent 96%)}#day .cover p{font-size:16px;line-height:1.95;color:#315a52}#day .cta{display:inline-flex;align-items:center;justify-content:center;gap:32px;background:var(--teal);font-weight:700;color:white;padding:15px 30px;border-radius:16px;box-shadow:0 4px 0 #054b41;margin-top:28px;min-height:56px}#day .cta:hover{background:#07574a}#day .cta:active{transform:translateY(2px);box-shadow:none}#day .desc{font-size:13px;color:var(--muted);margin-top:14px}#day .features{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0 24px;gap:16px}#day .feature{display:flex;gap:14px;padding:16px 10px}#day .feature h3{font-size:17px;margin-bottom:4px}#day .feature p{font-size:14px}#day .badgeicon{flex:none;height:44px;width:44px;background:#dceee5;display:grid;place-items:center;border-radius:14px;color:#146b58}#day .feature:nth-child(2) .badgeicon{background:#faebc8;color:#9b6315}#day .feature:last-child .badgeicon{background:#dfeaf5;color:#496a97}
+#day .bottom{display:flex;gap:15px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:20px 0 25px;font-size:12px;color:#586f69}#day .bottom span:last-child{white-space:nowrap}#day .qbox,#day .wrapup{max-width:700px;margin:4px auto 35px}#day .flexline{display:flex;align-items:center;justify-content:space-between;gap:10px}#day .progressinfo{font-size:14px;color:var(--muted);margin-bottom:9px}#day .barrow{display:flex;gap:4px;margin-bottom:20px}#day .barrow i{height:6px;background:#dce7df;flex:1;border-radius:8px}#day .barrow .done{background:#12816a}#day .barrow .here{background:#edb749}#day .sheet{background:white;padding:32px 40px;border-radius:24px;border:1px solid #dfe8df;box-shadow:0 9px 36px #1e554508}#day .smalltag{display:inline-block;font-size:13px;color:#096553;font-weight:bold;background:var(--wash);padding:4px 13px;border-radius:18px}#day .qbox h1{font-size:clamp(21px,2.55vw,25px);margin:14px 0 6px;min-height:3.12em;line-height:1.56}#day .hint{font-size:14px;margin-bottom:18px}#day .answers{display:grid;gap:9px}#day .pick{border-radius:14px;display:flex;align-items:center;gap:16px;border:1.4px solid #d7e2db;text-align:left;min-height:56px;padding:10px 18px;font-weight:650;transition:background .16s}#day .dot{flex:none;display:grid;place-items:center;width:23px;height:23px;border-radius:100%;border:2px solid var(--h);background:var(--bg);color:var(--h);font:600 14px Arial}#day .pick:nth-child(2) .dot,#day .pick:nth-child(4) .dot{transform:scale(.87)}#day .pick:nth-child(3) .dot{transform:scale(.74)}#day .pick small{margin-left:auto;font:13px Arial;color:#59716b;border:1px solid var(--line);border-radius:5px;padding:3px 6px}#day .pick.selected{border-color:var(--h);background:var(--bg)}#day .pick.selected .dot{background:var(--h);color:white}#day .below{display:flex;justify-content:space-between;margin-top:17px;color:#42645c}#day .linkbtn{padding:9px 4px;min-height:44px;display:flex;gap:6px;align-items:center;font-weight:600;font-size:14px}#day .linkbtn:hover{text-decoration:underline}
+#day dialog{max-width:min(540px,94vw);width:100%;padding:25px;border:none;border-radius:22px;background:white;color:var(--fg);max-height:86dvh}#day dialog::backdrop{background:#092e295e;backdrop-filter:blur(3px)}#day dialog h2{font-size:21px}#day dialog h3{font-size:16px;margin:15px 0 4px}#day dialog p{font-size:14px}#day #closepop{font-size:25px;border-radius:50%;width:38px;height:38px;line-height:1;background:#f2f6f4}#day .review{display:block;text-align:left;padding:12px 3px;border-bottom:1px solid var(--line);font-size:14px;width:100%;line-height:1.6}#day .review span{display:block;color:var(--teal);font-weight:bold}
+#day .wrapup{max-width:808px}#day .wrapup h1{font-size:clamp(24px,3vw,32px);margin:8px 0}#day .wrapup p{font-size:14px}#day .wrapup .sheet{margin:16px 0;padding:26px 30px}#day .wrapup .winner{border:2px solid #8ac7ac}#day .rtitle{display:flex;gap:15px;align-items:flex-start}#day .place{display:grid;place-items:center;height:42px;min-width:42px;padding:0 4px;border-radius:14px;font-size:16px;font-weight:bold;background:#e7f1ed;color:var(--teal)}#day .winner .place{background:#ffe49e;color:#644811}#day .rtitle h2{font-size:21px}#day .rscore{margin-left:auto;white-space:nowrap;font-size:14px;color:var(--teal)}#day .rscore b{font-size:24px}#day .explain{margin-top:14px}#day .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 12px}#day .stat{background:#f1f6fa;padding:10px 15px;border-radius:12px;color:#375774;font-size:13px}#day .stat:first-child{background:#eaf5ec;color:#23644a}#day .stat strong{display:block;font-size:21px}#day .wrapup details{padding:12px 0 0;border-top:1px solid var(--line);margin-top:12px;font-size:14px}#day summary{cursor:pointer;font-weight:650;color:var(--teal)}#day .wrapup details p{margin:8px 0}#day .warning{background:#fff2d5;padding:10px 14px;border-radius:10px;color:#705222;font-size:14px;margin-top:12px}#day .rankrow{display:grid;grid-template-columns:45px 1fr 65px;border-bottom:1px solid var(--line);padding:9px 0;font-size:14px}#day .rankrow b{text-align:right}#day .actions{display:flex;gap:14px;flex-wrap:wrap;padding:16px 0}#day .status{height:48vh;display:grid;place-content:center}#day .status .cta{display:block}
+@media(hover:hover){#day .pick:hover{background:var(--bg);border-color:var(--h)}}
+@media(max-width:820px){#day .feature{padding:4px;display:block}#day .feature h3{margin-top:10px}#day .covertext{padding-left:4.4%}#day .scenery{width:60%;height:86%}#day .cover p{font-size:14px}}
+@media(max-width:660px){#day .frame{width:calc(100% - 32px)}#day .navy{padding:14px 0}#day .brand{font-size:18px;gap:7px}#day .brand svg{width:32px}#day .pill{font-size:12px;min-height:38px;padding:5px 10px}#day .cover{align-items:flex-start;min-height:auto;background:linear-gradient(#e4f4ee,#cdebe9);border-radius:21px}#day .covertext{padding:26px 20px 0;width:100%;position:relative;margin-bottom:clamp(176px,63vw,410px)}#day .cover h1{font-size:clamp(29px,7.9vw,39px);margin-bottom:10px}#day .scenery{width:100%;height:auto;bottom:0}#day .cover p{font-size:14px;line-height:1.75}#day .eyebrow{font-size:12px;margin-bottom:8px}#day .cta{margin-top:17px;padding:12px 20px;min-height:50px;border-radius:13px;gap:15px}#day .cover .cta{width:100%;margin-top:15px}#day .desc{font-size:12px;text-align:center;margin-top:10px}#day .features{grid-template-columns:1fr;gap:17px;margin:22px 5px}#day .feature{display:flex;padding:0;gap:12px}#day .feature h3{margin:0 0 3px;font-size:15px}#day .feature p{font-size:13px}#day .bottom{font-size:11px;gap:6px;align-items:flex-start}#day .sheet{padding:21px 17px;border-radius:20px}#day .qbox h1{font-size:20px;min-height:auto;margin:12px 0 6px}#day .answers{gap:8px}#day .pick{padding:10px 14px;gap:13px;min-height:51px;font-size:15px}#day .pick small{display:none}#day .barrow{gap:2px;margin-bottom:14px}#day .progressinfo{font-size:13px}#day .hint{font-size:13px;margin-bottom:15px}#day .below{margin-top:9px}#day .wrapup .sheet{padding:18px 15px}#day .rtitle{gap:8px;flex-wrap:wrap}#day .rtitle>div{flex:1;min-width:112px}#day .rtitle h2{font-size:18px}#day .rtitle p{font-size:13px}#day .rscore b{font-size:20px}#day .place{min-width:34px;height:34px;font-size:14px;border-radius:10px}#day .stat{font-size:12px;padding:8px 10px}#day .stat strong{font-size:19px}#day .wrapup .stats{gap:6px}#day .qbox{margin-bottom:16px}}
+@media(max-height:700px) and (max-width:660px){#day .navy{padding:8px 0}#day .sheet{padding:15px}#day .pick{min-height:44px;padding:7px 12px}#day .qbox h1{font-size:18px;margin:9px 0 5px}#day .hint{margin-bottom:10px}}
+@media print{#day .navy button,#day .actions,#day .bottom,#day dialog{display:none}#day .sheet{break-inside:avoid;box-shadow:none}#day .frame{width:100%}#day .wrapup .sheet{padding:14px}#day .navy{padding:0 0 10px}}
+#day dialog:not([open]){display:none}#day dialog[open]{position:fixed;inset:0;margin:auto;height:fit-content;max-height:86vh;overflow:auto;z-index:50}
+#day .pick{font-size:16px}#day .cover .desc,#day .smalltag,#day .hint{font-size:14px}
+@media(max-width:660px){#day .cover p,#day .wrapup p{font-size:15px}#day .feature p{font-size:14px}#day .cover .desc{font-size:13px}}
+#day details li{font-size:15px;margin-bottom:.6rem;line-height:1.65}#day details ul{padding-left:1.3em}#day .qbox h1{overflow-wrap:anywhere}</style>
+<div id="day"><div class="frame">
+<div class="navy"><div class="brand"><svg width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><circle cx="21" cy="15" r="10" fill="#f3b53f"/><path d="M2 22Q9 11 22 25Q31 15 38 19V24Q32 20 22 31Q10 18 2 28Z" fill="#11826a"/><path d="M3 32Q10 25 16 32" fill="none" stroke="#326f5b" stroke-width="3" stroke-linecap="round"/></svg>しごと日和</div><button id="about" class="pill"><span class="help">?</span>診断について</button></div>
+<main id="bodyq"><section class="qbox sheet"><h1>30職種の適職診断</h1><p>診断画面を読み込んでいます。</p><p>画面が変わらない場合は、このページのURLをSafariまたはChromeで開いてください。JavaScriptが有効なブラウザが必要です。</p></section></main><div class="bottom"><span id="private"></span><span>match30　v4</span></div>
+<dialog id="pop"><div class="flexline"><h2 id="poptitle"></h2><button id="closepop" aria-label="閉じる">×</button></div><div id="popbody"></div></dialog>
+</div>
+<template id="land">
+<svg class="scenery" aria-hidden="true" viewBox="0 0 660 500" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#71c9cb"/><stop offset="1" stop-color="#389d9e"/></linearGradient>
+<linearGradient id="hill" x2=".5" y2="1"><stop stop-color="#c1db7d"/><stop offset="1" stop-color="#77bd81"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".34" stop-color="white"/></linearGradient>
+<mask id="leftfade"><rect width="660" height="500" fill="url(#fade)"/></mask>
+<g id="tree"><path d="M0 0L-14 -23L-7 -21L-13 -35L-6 -32L0 -61L7 -33L12 -34L7 -21L14 -23Z" fill="currentColor"/><path d="M0 -40V6" stroke="#245648" stroke-width="2.5"/></g>
+<g id="daisy"><path d="M0 0Q-1 10 4 17" fill="none" stroke="#2d7951" stroke-width="1.7"/><path d="M1 12Q-6 13 -7 6Q0 6 1 12" fill="#3e925c"/><g fill="currentColor"><circle r="3" cx="-4"/><circle r="3" cx="4"/><circle r="3" cy="-4"/><circle r="3" cy="4"/></g><circle r="2.6" fill="#f8b630"/></g>
+</defs>
+<g mask="url(#leftfade)">
+<circle cx="452" cy="142" r="64" fill="#ffe3a0"/><circle cx="452" cy="142" r="52" fill="#ffce63"/>
+<g fill="#fffffc" opacity=".9"><path d="M127 142Q144 127 169 130Q180 98 215 117Q236 84 278 120Q316 116 326 142Z"/><path d="M475 177Q490 165 520 165Q542 135 578 158Q615 152 626 177Z"/><path d="M215 206Q244 194 275 200Q298 170 328 191Q365 184 387 206Z"/></g>
+<g stroke="#28665d" stroke-linecap="round" stroke-width="2.7" fill="none"><path d="M320 89q9 -1 14 7q3 -10 16 -12M365 119q9 -2 12 4q3 -7 12 -7M296 152q6 -1 10 6q2 -6 9 -7"/></g>
+<path d="M0 273Q81 261 163 218Q219 193 253 232Q307 276 350 248Q411 216 450 237Q502 256 582 218L660 220V312H0Z" fill="#9fcebf"/>
+<path d="M0 282Q125 248 171 259Q258 223 286 242Q339 283 414 250Q464 235 510 272L660 278V315H0Z" fill="#76b6ae"/>
+<path d="M0 276H660V450H0Z" fill="url(#sea)"/>
+<path d="M75 288H259M113 305H148M330 302H416M292 320H368M397 289H443M205 335H268M100 365H345M382 336H438M156 345H183" stroke="#bfe4d9" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(331 279)"><path d="M0 0V39L-23 39Z" fill="#fff8da"/><path d="M4 9V39H19Z" fill="#fff"/><path d="M-28 42H25L18 50H-20Z" fill="#bd6043"/><path d="M-33 54h61" stroke="#d9f3de" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M383 319Q443 308 472 271Q527 236 660 263V500H500L524 352Z" fill="#428d77"/>
+<path d="M456 276Q520 224 660 248V315Q592 267 456 276Z" fill="#85b978"/>
+<g color="#2d7059"><use href="#tree" transform="translate(602 257) scale(.79)"/><use href="#tree" transform="translate(625 260) scale(1.18)"/><use href="#tree" transform="translate(649 260) scale(.85)"/></g>
+<g transform="translate(521 145)"><path d="M-19 31H19L28 120H-28Z" fill="#fff9df"/><path d="M4 32L10 120H28L19 32Z" fill="#eadcbd"/><path d="M-21 52H21L23 73H-23Z" fill="#df6549"/><path d="M-25 94H25L27 113H-27Z" fill="#df6549"/><path d="M-8 120V102Q0 94 8 102V120Z" fill="#214f50"/><path d="M-14 0H14V29H-14Z" fill="#ffd966" stroke="#21585a" stroke-width="5"/><path d="M0 0V25M-28 30H28M0 -25V-12" stroke="#21585a" stroke-width="4"/><path d="M-22 1L0 -18L22 1Z" fill="#db583f"/><path d="M-25 30V17H25V30M-20 32H20" stroke="#21585a" stroke-width="2.4" fill="none"/></g>
+<path d="M0 400Q146 378 297 370Q406 364 477 316Q563 259 660 303V500H0" fill="url(#hill)"/>
+<path d="M0 452Q126 371 236 400T533 372Q620 340 660 354V500H0" fill="#62ac79"/>
+<path d="M534 275C501 310 415 299 452 331S582 348 475 401S367 451 316 500H128Q222 455 375 414C521 376 516 369 445 343S473 299 534 275" fill="#ffe6ac"/>
+<g color="#32775e"><use href="#tree" transform="translate(390 356) scale(.8)"/><use href="#tree" transform="translate(414 347) scale(1.1)"/><use href="#tree" transform="translate(600 335) scale(1.0)"/><use href="#tree" transform="translate(634 344) scale(1.6)"/></g>
+<path d="M360 501Q455 425 660 399V500" fill="#378969"/>
+<path d="M0 430Q128 391 210 446L81 500H0Z" fill="#338669"/>
+<g color="#fffce5"><use href="#daisy" x="524" y="406"/><use href="#daisy" x="550" y="396"/><use href="#daisy" x="580" y="425"/><use href="#daisy" x="612" y="414"/><use href="#daisy" x="635" y="394"/><use href="#daisy" x="346" y="383"/><use href="#daisy" x="236" y="422"/><use href="#daisy" x="204" y="406"/><use href="#daisy" x="152" y="435"/></g>
+<g color="#ffda5e"><use href="#daisy" x="466" y="428"/><use href="#daisy" x="510" y="437"/><use href="#daisy" x="569" y="400"/><use href="#daisy" x="593" y="388"/><use href="#daisy" x="626" y="445"/><use href="#daisy" x="320" y="394"/><use href="#daisy" x="185" y="429"/></g>
+<g stroke="#256f53" stroke-linecap="round" stroke-width="4" fill="none"><path d="M475 480l-9 -12m9 12l2 -17m62 1l-8 -14m8 14l4 -17m60 31l-9 -11m9 11l2 -16m-341 -52l-5 -10m5 10l3 -11"/></g>
+</g></svg></template>
+<script>
+(()=>{
+'use strict'
+const D=__DATA__, $=id=>document.getElementById(id), body=$('bodyq'), base=D.questions.slice(0,30), extra=D.questions.slice(30), keys=Object.keys(D.axes), ids=Object.keys(D.groups).sort()
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const fix=(s,n=6)=>+s.toFixed(n), f=n=>n.toFixed(2)
+function score(x,authoritative){
+ const list=ids.map(g=>{
+  const rows=D.groups[g].map(row=>{
+   const terms=row.f.map(([key,p,t])=>[key,p*Math.min(1,x[key]/t)])
+   return {...row,terms,score:terms.reduce((a,b)=>a+b[1],0)}
+  }).sort((a,b)=>b.score-a.score)
+  let best=rows[0].score,sum=0,weight={}
+  for(const row of rows){
+   let w=Math.exp((row.score-best)/D.temp);sum+=w
+   for(const [k,p] of row.f)weight[k]=(weight[k]||0)+p*w
+  }
+  for(const k in weight)weight[k]/=sum
+  return {g,rows,weight,score:authoritative&&typeof authoritative[g]==="number"?authoritative[g]:fix(best+D.temp*Math.log(sum/rows.length))}
+ }).sort((a,b)=>b.score-a.score)
+ list.forEach((row,i)=>row.rank=i&&row.score===list[i-1].score?list[i-1].rank:i+1)
+ return list
+}
+function next(list,asked,values){
+ if(asked.size>=D.limit||list[29].rank===1)return null
+ const best=list[0].score
+ if(fix(best-list[3].score)>D.gaps[asked.size])return null
+ const top=list.filter(r=>r.rank<=D.top).map(r=>[Math.exp((r.score-best)/D.decay),r.weight])
+ const total=top.reduce((s,[w])=>s+w,0)
+ let maximum=0,chosen=null
+ for(const q of extra){
+  const k=q.axis
+  if(asked.has(k))continue
+  const avg=top.reduce((s,[w,row])=>s+w*(row[k]||0),0)/total
+  const variance=top.reduce((s,[w,row])=>s+w*((row[k]||0)-avg)**2,0)/total
+  const u=D.shared.includes(k)?D.unc[values[D.links[k][0]]-1]:.35
+  const priority=Math.floor(variance*u*u*1000000+.5)
+  if(priority>maximum){maximum=priority;chosen=q}
+ }
+ return chosen
+}
+function offline(history){
+ const x={},asked=new Set(),vs=history.slice(0,30).map(h=>h.v)
+ for(const k of keys){
+  const [a,b,w,r]=D.links[k]
+  x[k]=((vs[a]-1)*w+(vs[b]-1)*r)*2.5/(w+r)
+ }
+ for(const {q,v} of history.slice(30)){
+  x[q.axis]=(x[q.axis]+10*(v-1))/5
+  asked.add(q.axis)
+ }
+ const list=score(x),hold=list[29].rank===1||vs.some(v=>vs.filter(t=>t===v).length>=29)
+ return {x,next:hold?null:next(list,asked,vs),hold}
+}
+const svg=(s,w=23)=>'<svg width="'+w+'" height="'+w+'" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+s+'</svg>'
+
+const icons=[svg('<circle cx="12" cy="12" r="9"/><path d="M12 7V12L16 14"/>'),svg('<path d="M5 4H19V20H5ZM8 8H16M8 12H16M8 16H12"/>'),svg('<path d="M4 20V13H8V20ZM10 20V5H14V20ZM16 20V9H20V20Z"/>')]
+let answers=[],pending=null,current=null,sequence=0,locked=false,stage='start',timer,editing=-1
+const privacy=D.server?'回答は採点のためサーバーに送信します。アプリは回答を保存しません。':'回答はこの画面内だけで計算します。回答は送信・保存しません。'
+$('private').textContent=privacy
+const button=(act,txt,cls='linkbtn')=>'<button class="'+cls+'" data-act="'+act+'">'+txt+'</button>'
+const popup=$('pop')
+if(typeof popup.showModal!=='function'){
+ popup.showModal=function(){popup.setAttribute('open','');popup.style.display='block'}
+ popup.close=function(){popup.removeAttribute('open');popup.style.display='none'}
+}
+function dialog(title,html){
+ $('poptitle').textContent=title;$('popbody').innerHTML=html;$('pop').showModal();$('pop').scrollTop=0
+}
+$('closepop').onclick=()=>$('pop').close()
+$('about').onclick=()=>dialog('診断について','<h3>どんな診断？</h3><p>興味・普段の行動・自分が得意だと思うこと・過ごしやすい環境をもとに、95種類の仕事内容を採点し、30の職業分類から候補を提案します。</p><h3>回答のしかた</h3><p>基本30問に5段階で回答します。上位候補の差が小さいときは、仕事によって重みが異なる項目を最大5問確認します。それぞれの要素を二つの場面から推定します。試作段階で、実際の回答者を対象にした精度の検証はこれからです。回答は「戻る」や「回答一覧」から修正できます。</p><h3>結果の読み方</h3><p>点数は独自の配点による比較値です。就職の確率や能力を示す検査ではありません。AI曝露度と求人倍率は参考情報で、順位には使いません。</p><h3>回答データ</h3><p>'+privacy+' 再読み込みで最初に戻ります。</p>')
+function render(html){
+ body.innerHTML=html
+ window.scrollTo(0,0)
+ const heading=body.querySelector('h1')
+ if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});heading.style.outline='none'}
+}
+function home(){
+ stage='start';answers=[];current=null;editing=-1;locked=false;sequence++
+ render('<section class="cover">'+$('land').innerHTML+'<div class="covertext"><div class="eyebrow">30職種の適職診断</div><h1>自分に合う仕事を、<br><span class="highlight">見つけよう。</span></h1><p>普段、どんなことに心が動く？<br>身近な場面から、仕事のヒントを探そう。</p>'+button('start','診断をはじめる','cta')+'<div class="desc">基本30問 ＋ 追加は最大5問</div></div></section><section class="features">'+
+ [['5段階で回答','1問ずつ、今の気持ちに近いものを選べます。'],['自分に合う候補を比較','おすすめの職種と、その理由を確認できます。'],['仕事の今を知る','求人倍率とAIの影響の受けやすさを見比べられます。']].map(([h,p],i)=>'<div class="feature"><span class="badgeicon">'+icons[i]+'</span><div><h3>'+h+'</h3><p>'+p+'</p></div></div>').join('')+'</section>')
+}
+const colors=[['#087060','#dff4eb'],['#488771','#ebf6ed'],['#748785','#f1f4f2'],['#aa7541','#fff5e6'],['#a95b32','#fce7d9']]
+function question(q,previous){
+ stage='question';current=q;locked=false
+ const i=editing>=0?editing:answers.length,more=i>=30
+ let index=more?i-30:i
+ let hint=({'興味':'得意かどうかは気にせず、興味で選んでください。','得意なこと':'普段の自分ならできそうか、思い浮かべてください。','普段の行動':'理想よりも、いつもの自分に近いものを選んでください。','過ごしやすさ':'無理なく続けられるか、想像してみてください。'})[q.category]
+ render('<section class="qbox"><div class="flexline progressinfo"><span>'+(more?'追加質問　'+(index+1)+' / 最大5':'基本質問　'+(index+1)+' / 30')+'</span><span>'+(editing>=0?'回答を変更中':more?'候補の違いを確認中':i+'問 回答済み')+'</span></div><div class="barrow">'+Array.from({length:more?5:30},(_,j)=>'<i class="'+(j<index?'done':j===index?'here':'')+'"></i>').join('')+'</div><div class="sheet"><span class="smalltag">'+esc(q.category)+'</span><h1>'+esc(q.prompt)+'</h1><p class="hint">'+hint+'</p><div class="answers">'+[5,4,3,2,1].map((v,j)=>'<button class="pick '+(previous===v?'selected':'')+'" style="--h:'+colors[j][0]+';--bg:'+colors[j][1]+'" data-v="'+v+'"><span class="dot">'+(previous===v?'✓':'')+'</span>'+D.levels[v-1]+'<small aria-hidden="true">'+v+'</small></button>').join('')+'</div></div><div class="below">'+button(editing>=0?'cancel':'back',editing>=0?'変更をやめる':'戻る')+(answers.length&&editing<0?button('review','回答一覧'):'')+'</div></section>')
+}
+function choose(v){
+ if(locked||stage!=='question'||$('pop').hasAttribute('open'))return
+ locked=true
+ body.querySelectorAll('.pick').forEach(b=>{b.classList.toggle('selected',+b.dataset.v===v);b.firstChild.textContent=+b.dataset.v===v?'✓':''})
+ setTimeout(()=>{
+  if(editing>=0){
+   if(answers[editing].v!==v){answers[editing].v=v;answers=answers.slice(0,Math.max(30,editing+1))}
+   editing=-1
+  }else answers.push({q:current,v})
+  advance()
+ },190)
+}
+function receive(state){
+ pending=null;clearTimeout(timer)
+ if(state.next)question(state.next)
+ else result(state)
+}
+function advance(){
+ if(answers.length<30){question(base[answers.length]);return}
+ if(!D.server){receive(offline(answers));return}
+ stage='loading';locked=true
+ const seq=++sequence;pending=seq
+ render('<div class="status" role="status">候補の違いを確認中…</div>')
+ timer=setTimeout(()=>fail(seq),10000)
+ if(window.Shiny)Shiny.setInputValue('quiz_answers',{seq,answers:answers.map(a=>a.v)},{priority:'event'})
+}
+function fail(seq){
+ if(seq!==pending)return
+ pending=null;locked=false;clearTimeout(timer)
+ render('<div class="status">採点サーバーに接続できませんでした。'+button('retry','同じ回答で再試行','cta')+button('back','戻る')+'</div>')
+}
+if(D.server)Shiny.addCustomMessageHandler('quiz_state',msg=>{
+ if(msg.seq!==pending)return
+ if(msg.error)fail(msg.seq);else receive(msg.state)
+})
+function panel(z,x){
+ const r=z.rows[0]
+ let [year,ratio,method,job,notes,ilo,gen,ai,count,ni,ng,na]=D.values[r.k].map(esc)
+ const ties=z.rows.filter(t=>Math.abs(t.score-r.score)<1e-8)
+ const positive=r.terms.filter(([k,p])=>x[k]>5&&D.axes[k].b===0).sort((a,b)=>b[1]-a[1]).slice(0,3)
+ const caution=r.terms.filter(([k])=>D.axes[k].b===2&&x[k]<=D.low)
+ const name=k=>esc(D.axes[k].name)
+ const shown=positive.map(([k])=>{
+  const [a,b,w]=D.links[k],follow=answers.find(h=>h.q.axis===k)
+  const source=(q,v)=>'<li>'+esc(q.prompt)+' <b>'+esc(D.levels[v-1])+'</b></li>'
+  return '<p><b>'+name(k)+'</b>　'+f(x[k])+' / 10</p><ul>'+source(base[a],answers[a].v)+source(base[b],answers[b].v)+(follow?source(follow.q,follow.v):'')+'</ul>'
+ }).join('')
+ const explain=positive.length?'回答から推定した「'+positive.map(([k])=>name(k)).join('」「')+'」が、この仕事内容の得点に反映されました。':'この仕事に関連する興味の推定値は、どれも中間点以下です。ほかの候補と仕事内容を比べてみてください。'
+ const tied=ties.length>1?'<p>同点の仕事内容　'+ties.slice(1).map(t=>esc(t.n)).join(' ／ ')+'</p>':''
+ const metric=(v,suffix='')=>v&&Number.isFinite(+v)?v+suffix:'データなし'
+ return '<article class="sheet '+(z.rank===1?'winner':'')+'"><div class="rtitle"><span class="place">'+z.rank+'位</span><div><h2>'+esc(D.names[z.g])+'</h2><p>得点が高い仕事の例　'+esc(r.n)+'</p></div><span class="rscore"><b>'+f(z.score)+'</b> 点</span></div><p class="explain">'+explain+'</p>'+tied+(shown?'<details><summary>どの回答が関係した？</summary>'+shown+'<p>上から主質問、副質問、該当する場合は追加質問です。自分の興味と違うと感じたら、候補の仕事内容も確かめてみましょう。</p></details>':'')+
+ (caution.length?'<div class="warning">働く前に確認したい条件　'+caution.map(([k])=>name(k)).join('・')+'</div>':'')+
+ '<div class="stats"><div class="stat">有効求人倍率（参考）<strong>'+metric(ratio,' 倍')+'</strong></div><div class="stat">生成AI曝露度（ILO）<strong>'+metric(ilo)+'</strong></div></div><p>'+year+'年 ｜ 求人は元の統計区分、AIは上の仕事例の数値です。AI曝露度は失業確率を示しません。</p>'+
+ '<details><summary>統計の出所と読み方</summary><p>求人倍率は、有効求職者1人あたりの有効求人数です。人手不足の人数は分かりません。</p><p>厚生労働省「一般職業紹介状況」第21表−7（パートタイムを含む常用）<br>'+job+'<br>'+method+'。'+notes+'</p><p>AI曝露度は業務がAIの影響を受けうる度合いです。仕事がなくなる確率ではありません。指標によって尺度が異なります。</p><p>'+esc(r.n)+'<br>ILO WP140 生成AI　'+metric(ilo)+'（'+ni+'/'+count+'コード）<br>DAIOE 生成AI　'+metric(gen)+'（'+ng+'/'+count+'コード）<br>DAIOE AI全般　'+metric(ai)+'（'+na+'/'+count+'コード）</p><p>各指標は対象となる職業コードのうち値のあるものの平均です。グループ提供の職業表を参照しています。</p></details>'+
+ '<details><summary>得点の内訳を見る</summary><p>'+esc(r.n)+'の得点は '+f(r.score)+' 点です。分類全体の点は、含まれる仕事の中で高い得点を重視して集計します。</p>'+
+ r.terms.map(([k,p],i)=>'<div class="flexline"><span>'+name(k)+'</span><span>'+f(p)+' / '+r.f[i][1]+'点</span></div>').join('')+
+ '<p>関心に60点、得意に25点、環境に15点を配分。各要素の基本点は主質問8対副質問1の加重平均です。個別に確認した要素だけ、基本点を20％、追加回答を80％反映しています。</p></details></article>'
+}
+function stability(list){
+ // 追加質問の経路は固定し、基本回答を一つずつ中立に置き換える。
+ const changed=answers.slice(0,30).map((a,i)=>a.v===3?-1:i).filter(i=>i>=0)
+ if(changed.length<2)return ''
+ const leader=list[0].g
+ let keeps=0,top3=0
+ for(const i of changed){
+  const copy=answers.slice()
+  copy[i]={q:copy[i].q,v:3}
+  const test=offline(copy)
+  if(test.hold)continue
+  const place=score(test.x).find(z=>z.g===leader).rank
+  if(place===1)keeps++
+  if(place<=3)top3++
+ }
+ const note=top3<changed.length?'一つの回答で上位3位から外れる場合があります。ほかの候補も比べてみてください。':keeps<changed.length?'一つの回答で首位が変わる場合があります。上位の候補を並べて見てみましょう。':'この範囲では、どの回答を一つ変えても首位に残りました。'
+ return '<details><summary>1問の答えで順位は変わる？</summary><p>'+note+'</p><p>「'+esc(D.names[leader])+'」が1位に残ったのは '+keeps+' / '+changed.length+' 通り、3位以内に残ったのは '+top3+' / '+changed.length+' 通りです。同順位を含み、判定保留は含めません。</p><p>中立以外の基本回答を一つずつ「どちらともいえない」に置き換えました。追加回答は固定した参考値です。適職の確率や実際の再診断結果とは異なります。</p></details>'
+}
+function result(state){
+ stage='results';current=null;locked=false
+ let rr=score(state.x,state.scores),show=rr.filter(z=>z.rank<=3)
+ const flat=state.hold||rr[29].rank===1
+ const delta=rr[0].score-rr[1].score
+ let html='<section class="wrapup"><span class="smalltag">診断結果　／　'+answers.length+'問に回答</span>'
+ if(flat)html+='<h1>今回は候補を絞り込めませんでした。</h1><p>基本30問で同じ回答が29問以上ある場合、または全職種が同点の場合は、順位を出しません。普段の自分を思い浮かべて回答を見直すこともできます。</p>'
+ else{
+  html+='<h1>あなたに合いそうな仕事</h1><p>上位3位までを表示しています。同点の職種は同じ順位です。点数は100点満点の比較値で、適職である確率を表すものではありません。</p>'
+  if(!Object.keys(state.x).some(k=>D.axes[k].b===0&&state.x[k]>5))html+='<div class="warning">興味に関する推定値がすべて中間点以下でした。相対的に得点が高い順です。無理に仕事を選ぶ必要はありません。</div>'
+  if(delta<3)html+='<div class="warning">'+(delta===0?'1位が複数あります。':'1位と2位の差は '+f(delta)+' 点です。')+' 仕事内容や働き方も比べてみましょう。</div>'
+  if(rr[1].rank!==1)html+=stability(rr)
+  html+=show.map(v=>panel(v,state.x)).join('')+'<details><summary>全30職種の順位を見る</summary>'+rr.map(v=>'<div class="rankrow"><span>'+v.rank+'位</span><span>'+esc(D.names[v.g])+'</span><b>'+f(v.score)+'</b></div>').join('')+'</details>'
+ }
+ html+='<div class="actions">'+button('review','回答を見直す','pill')+button('back','最後の質問に戻る','pill')+button('reset','もう一度診断する','pill')+(flat?'':button('print','印刷・PDF保存','pill'))+'</div><p>試作版です。職業選びのヒントとしてご利用ください。資格や採用条件は考慮していません。</p></section>'
+ render(html)
+}
+function review(){
+ dialog('回答一覧','<p>選ぶと回答を変更できます。変更後の追加質問は選び直されます。基本質問のほかの回答は残ります。</p>'+answers.map(({q,v},i)=>'<button class="review" data-edit="'+i+'">'+(i+1)+'. '+esc(q.prompt)+'<span>'+D.levels[v-1]+'</span></button>').join(''))
+}
+$('day').addEventListener('click',ev=>{
+ const b=ev.target.closest('button')
+ if(!b||locked)return
+ if(b.dataset.v){choose(+b.dataset.v);return}
+ if('edit' in b.dataset){
+  editing=+b.dataset.edit;$('pop').close();question(answers[editing].q,answers[editing].v);return
+ }
+ switch(b.dataset.act){
+ case 'start':case 'retry':advance();break
+ case 'back':{
+  if(!answers.length){home();break}
+  const last=answers.pop();question(last.q,last.v);break
+ }
+ case 'review':review();break
+ case 'cancel':editing=-1;advance();break
+ case 'print':window.print();break
+ case 'reset':dialog('はじめからやり直しますか？','<p>今の回答は消去されます。</p>'+button('confirm','回答を消してやり直す','cta'));break
+ case 'confirm':$('pop').close();home();break
+ }
+})
+document.addEventListener('keydown',ev=>{
+ if(stage==='question'&&!ev.repeat&&!ev.altKey&&!ev.metaKey&&!ev.ctrlKey&&/^[1-5]$/.test(ev.key))choose(+ev.key)
+})
+home()
+})()
+</script></div>
